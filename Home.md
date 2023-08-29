@@ -2,6 +2,6 @@
 > # And more from the Fall Semester 
 ***
 
-### Weeks
+## Weeks
 
 ## Google Notes during class:
