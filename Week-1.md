@@ -11,7 +11,8 @@
 > * _Formatting rules that specify how data is packaged into messages_
 > * _Rules on how those data "packages" are sent and received_ 
 >
-> ### Protocol Suite: A set of protocols designed to work together 
+> ### Protocol Suite: 
+> A set of protocols designed to work together 
 >
 > * _TCP/IP, Industrial Controls/SCADA. ZigBee, Bluetooth, Cellular (2G. 3G. LTE), etc._ 
 >
