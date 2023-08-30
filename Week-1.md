@@ -77,7 +77,7 @@
 > * * _Logical addressing of systems (EX: IP addressing)_
 > * * _**Packet Forwarding or routing**_
 >
-> Layer 2: Data Link
+> ### Layer 2: Data Link
 >
 > * _Node-to-node data transfer (between two directly connected nodes) Ex: Network Adatopers (NICs) using MAC Addresses to send packers to next Network Adapter_
 > * _**Media Access**- how do systems deal with sending 1'a and 0's across a shared media_ 
