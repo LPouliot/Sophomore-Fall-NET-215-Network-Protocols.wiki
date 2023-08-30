@@ -46,6 +46,30 @@
 
 ### [OSI Review](https://drive.google.com/drive/folders/1kcdB2km0tSSI_hZU8wsrT0QW5BSqBSqU) 
 
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/307bc7a1-e1f7-485d-ab6b-bfdf669b6827)
 
+> ### Layer 7: Application 
+>
+> * _"Closest to the end user"_
+> * _Protocols are used by applications that users interact with directly. Ex: Email, Web browsing, and video conferences (Zoom)_ 
+>
+> ### Layer 6: Presentation 
+> 
+> * _"Presents" Data for the application or network. _
+> * _Ex: encryption and decryption of data for secure connection
+>
+> ### Layer 5: Session
+>
+> * _Functions involving setup, coordination (EX: how long a system waits for a response), and termination between the applications at the end of the session._
+>
+> ### Layer 4: Transport
+>
+> * _Provide for communication from an application program on one computer to another _
+> * _Specifications on:_
+> * * _Controlling the **Maximum rate** a receiver can accept data _
+> * * _Mechanisms to avoid network **congestion**_
+> * * _Techniques to ensure that all data is received in the **correct order**_ 
+>
+> ### Layer 3: Network
 
 ### [Packet Headers](https://drive.google.com/drive/folders/1kcdB2km0tSSI_hZU8wsrT0QW5BSqBSqU) 
