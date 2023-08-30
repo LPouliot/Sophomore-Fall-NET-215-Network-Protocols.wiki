@@ -9,7 +9,7 @@
 >
 > * _Mechanisms for devices to identify and make connections with each other_
 > * _Formatting rules that specify how data is packaged into messages_
-> * _Rules on how those data "packages" are sent and received 
+> * _Rules on how those data "packages" are sent and received_ 
 >
 > ### Protocol Suite: A set of protocols designed to work together 
 >
@@ -31,13 +31,13 @@
 > ### Reference Model:
 > 
 > * _Provides consistency by **describing what has to be done at a particular layer, but now prescribing how it should be accomplished**_
-> * _Not intended to provide a sufficient level of detail to define the implementation _
+> * _Not intended to provide a sufficient level of detail to define the implementation_
 > * _The primary purpose is to aid in a clearer understanding of the functions and processes involved_
 > * _OSI Model is the most widely known internetwork reference model_
 >
 > ### Benefits of Layering Models
 >
-> * _Assists in Procotol design _
+> * _Assists in Procotol design_
 > * _Defined information that they act upon and a defined interface to the layers above and below_
 > * _Fosters collaboration (products from different vendors can work together)_
 > * _Prevents technology or capability changes in one layer from affecting each other_
