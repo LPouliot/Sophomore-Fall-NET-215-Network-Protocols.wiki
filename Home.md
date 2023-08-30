@@ -2,6 +2,6 @@
 > # And more from the Fall Semester 
 ***
 
-## Weeks
+## [Weeks](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Weeks)
 
 ## Google Notes during class:
