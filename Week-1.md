@@ -55,7 +55,7 @@
 >
 > ### Layer 6: Presentation 
 > 
-> * _"Presents" Data for the application or network. _
+> * _"Presents" Data for the application or network._
 > * _Ex: encryption and decryption of data for secure connection
 >
 > ### Layer 5: Session
@@ -64,12 +64,27 @@
 >
 > ### Layer 4: Transport
 >
-> * _Provide for communication from an application program on one computer to another _
+> * _Provide for communication from an application program on one computer to another_
 > * _Specifications on:_
-> * * _Controlling the **Maximum rate** a receiver can accept data _
+> * * _Controlling the **Maximum rate** a receiver can accept data_
 > * * _Mechanisms to avoid network **congestion**_
 > * * _Techniques to ensure that all data is received in the **correct order**_ 
 >
 > ### Layer 3: Network
+>
+> * _Specify communication across the internet (spanning multiple interconnected networks)_
+> * _Includes:_
+> * * _Logical addressing of systems (EX: IP addressing)_
+> * * _**Packet Forwarding or routing**_
+>
+> Layer 2: Data Link
+>
+> * _Node-to-node data transfer (between two directly connected nodes) Ex: Network Adatopers (NICs) using MAC Addresses to send packers to next Network Adapter_
+> * _**Media Access**- how do systems deal with sending 1'a and 0's across a shared media_ 
+>
+> ### Layer 1: Physical 
+>
+> * _How the 1's and 0's physically sent between nodes_
+> * _Ex: Cable types, layout of pins, voltages, radio frequency link, fiber optic light pulses_  
 
 ### [Packet Headers](https://drive.google.com/drive/folders/1kcdB2km0tSSI_hZU8wsrT0QW5BSqBSqU) 
