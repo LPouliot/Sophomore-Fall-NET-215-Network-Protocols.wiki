@@ -5,6 +5,8 @@
 
 ## [Cyber Terms](https://drive.google.com/file/d/1P5L57yGy0cSfCDL2RPZNkKyRg8yt7-u3/view?ts=64f1f288)
 
+## [Cyber Guide](https://cybersecurityguide.org/)
+
 ***
 
 ## [Weeks](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Week-1)
