@@ -131,9 +131,8 @@
 > * * All specifications relating to electrical properties, radio frequencies, and signals belong in Layer 1
 > Network Interface Layer (TCP/IP Layer 1)
 > * * Specify details about communication between higher layers of protocols (Implemented in SW), and the underlying network (Implemented in hardware)
-> 
-> Maximum packet size that a network can support 
-> Protocols used to access the underlying medium and hardware addressing 
+> Maximum packet size that a network can support. 
+> Protocols used to access the underlying medium and hardware addressing. 
 
 
 
