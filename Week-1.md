@@ -87,4 +87,6 @@
 > * _How the 1's and 0's physically sent between nodes_
 > * _Ex: Cable types, layout of pins, voltages, radio frequency link, fiber optic light pulses_  
 
-### [Packet Headers](https://drive.google.com/drive/folders/1kcdB2km0tSSI_hZU8wsrT0QW5BSqBSqU) 
+## [Packet Headers](https://drive.google.com/drive/folders/1kcdB2km0tSSI_hZU8wsrT0QW5BSqBSqU) 
+
+### How Data Passes Through Layers
