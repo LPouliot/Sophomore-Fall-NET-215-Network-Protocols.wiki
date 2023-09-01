@@ -89,4 +89,55 @@
 
 ## [Packet Headers](https://drive.google.com/drive/folders/1kcdB2km0tSSI_hZU8wsrT0QW5BSqBSqU) 
 
-### How Data Passes Through Layers
+> ### How Data Passes Through Layers
+> 
+> * Protocol implementations follow the **layering model** and pass the output from a protocol in one layer to the input of a protocol in the next.
+> * * Pointers may be passed instead of packet copies for efficiency
+> General Procedure:
+> * * An application places data it wishes to send in a packet. The packet passes down through each layer of protocols
+> * * Once passed through all layers on the sending computer, the packet leaves the computer and is transmitted across the physical network. 
+> * * When it reaches the receding computer, the packet passes back up through the layers of protocols.
+> * * If the application on the receiver sends a **response**, the process is **reversed**.  
+
+> ### How Data Passes Through the Layers:
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/3c10252d-e6ba-4e77-a734-5792eb0ec99c)
+
+> ### OSI Model:
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/14e7047c-9116-470d-a3f0-92b280e5d8b0)
+
+> ### Headers and Layers:
+> 
+> * Each layer of protocol software ensures that the message arrives as expected.
+> * Protocol software on the two machines must exchange information
+> * * Each layer on the sender prepends extra info onto the packet 
+> * * The corresponding protocol layer on the receiver removes and uses the extra info.
+> * Additional info added by a protocol is known as a **header**
+> * Headers are added by protocol software on the sending computer
+> * * That is, the Transport Layer (4) pretends a header, and then the Internet layer presents a header, and so on.
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/06f34966-d5b6-433a-978e-c4832ff6736e)
+
+> ### Packet Headers:
+> 
+> * As data gets passed down through the different layers, it gets **encapsulated (wrapped)** with headers that contain the metadata needed for that layer.
+> * * Note: For network protocols, "encapsulation" generally means adding data to the beginning of an existing packet, but not to the end. 
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/30400c91-e855-46ff-a0de-a33f3af00965)
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/f9033731-6b19-49b4-96c1-411375e8c331)
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/92723873-fb85-479b-a92a-317420b752ec)
+
+> ### Layering Models:
+>
+> * Physical Layer (OSI Layer 1)
+* * > Specify details about the underlying transmission medium and hardware
+* * > All specifications relating to electrical properties, radio frequencies, and signals belong in Layer 1
+> Network Interface Layer (TCP/IP Layer 1)
+> * * Specify details about communication between higher layers of protocols (Implemented in SW), and the underlying network (Implemented in hardware) 
+> Maximum packet size that a network can support 
+> Protocols used to access the underlying medium and hardware addressing 
+
+
+
+
+
+
+
+
