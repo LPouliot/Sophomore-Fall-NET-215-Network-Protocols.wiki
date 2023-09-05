@@ -1,6 +1,6 @@
 ## Week 1: Course Introduction
 
-> [Notes](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Week-1)
+> [Notes](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Notes1)
 >
 > (Basic labs were already completed) 
 
