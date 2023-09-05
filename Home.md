@@ -9,6 +9,6 @@
 
 ***
 
-## [Weeks](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Week-1)
+## [Weeks](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/1Weeks)
 
 ## Google Notes during class:
