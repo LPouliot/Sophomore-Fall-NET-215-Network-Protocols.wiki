@@ -8,10 +8,10 @@
 
 ## Week 2: OSI and TCP/IP Models
 
-> * Notes  
+> Notes  
 >
-> * Lab 2-1 
+> Lab 2-1 
 >
-> * Lab 2-2 
+> Lab 2-2 
 
 ***
