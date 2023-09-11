@@ -10,7 +10,7 @@
 
 ## I. Observe a simple capture - Ping the Default Gateway
 
-> * ONE) Capture a "ping" to the default gateway (for Skiff, this is 192.168.1.250; from your home network, you can use the "ipconfig /all" command to identify your gateway, or in linux use ip addr)
+ONE) Capture a "ping" to the default gateway (for Skiff, this is 192.168.1.250; from your home network, you can use the "ipconfig /all" command to identify your gateway, or in linux use ip addr)
 >
 > * On your classroom Workstation, open a command prompt (start button and then cmd.exe)
 > * Type "ipconfig /all" and record the IP address of the default gateway
@@ -19,7 +19,7 @@
 > * Back in the command prompt, ping the Default Gateway IP address
 > * * ping ip_address_of_gateway
 
-> ## TWO) Inspect the results in Wireshark
+TWO) Inspect the results in Wireshark
 >
 > * Click on the ICMP Ping Request packet
 > * Record: What are the source and destination MAC addresses
