@@ -99,7 +99,9 @@
 > ### What is Ethernet
 > * Not a cable, but a communications paradigm/protocol 
 > * Used in Bus, Star, and "Star" like topologies 
+>
 ![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/3c0e71d8-f525-424e-b036-9fd2aa50cea0)
+>
 > * Protocol check 
 > ** Line is checked to see if it's clear, if so, a message sent
 > * If 2 computers send at the same time -> collision
@@ -114,6 +116,7 @@
 > ### Ethernet Frame Format 
 > * The tern frame format refers to the way a packet is organized 
 > ** Including details such as the size and meaning of the individual fields
+>
 ![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/3b18b8bf-d1ca-4c24-8d80-05b2dff3c6a5)
 >
 > ### What are the addresses used in the Ethernet Header
