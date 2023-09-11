@@ -2,8 +2,8 @@
 
 ***
 
-# ARP Intro 
-## Address Resolution Protocol 
+## ARP Intro 
+> ## Address Resolution Protocol 
 >
 > ### Need for Address Resolution
 > * Layer 2 Addresses
@@ -36,12 +36,10 @@
 >
 > ### ARP and Default Gateways
 > * When a host needs to communicate with a system on a different network- needs MAC of the Default Gateway 
-![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/409e5ca5-37a2-4fe6-b6d4-84fbc3c0e3f2)
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/409e5ca5-37a2-4fe6-b6d4-84fbc3c0e3f2) 
 
-
-# ARP Caching 
-
-## ARP and Performance/Efficiency 
+## ARP Caching 
+> ## ARP and Performance/Efficiency 
 >
 > ### Bandwith Issues:
 > * Each time a device sends an ARP message, **it ties up the local network** 
@@ -56,8 +54,8 @@
 > * **The solution** to the issue is to employ **caching** 
 >
 > * Along with **reducing network traffic**, caching also ensures the **resolution of commonly used addresses is fast.**
-
-## ARP Caching and Message Processing
+>
+> ## ARP Caching and Message Processing
 >
 > * Sending an ARP request for each datagram is inefficient
 > ** Three frames traverse the network for each datagram (an ARP request, ARP response, and the data datagram itself)
@@ -84,7 +82,7 @@
 > ** If communication with the entry continues in that time, the timeout can extend to a few minutes. 
 
 
-# ARP Message Format
+## ARP Message Format
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/d4642aa6-010b-4bd0-97a2-06743240603d)
 ![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/fff51b5e-c9c8-44e7-a2f0-1a645a5c8a59)
