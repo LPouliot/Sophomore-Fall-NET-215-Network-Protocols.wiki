@@ -1,1 +1,33 @@
-1
+#  Lab 2-1: OSI Observation Capture
+
+## Objective: In this lab, students will observe traffic in a simple LAN
+
+## Goals:
+
+> Understand the role of MAC addresses in LAN communication
+> Observe ARP communication
+> Introduce basic features of Wireshark and traffic analysis
+
+## I. Observe a simple capture - Ping the Default Gateway
+
+> * 1. Capture a "ping" to the default gateway (for Skiff, this is 192.168.1.250; from your home network, you can use the "ipconfig /all" command to identify your gateway, or in linux use ip addr)
+>
+> * On your classroom Workstation, open a command prompt (start button and then cmd.exe)
+> * Type "ipconfig /all" and record the IP address of the default gateway
+> * Leaving the command prompt open, start the Wireshark application
+> * In Wireshark, start a capture of the Ethernet interface
+> * Back in the command prompt, ping the Default Gateway IP address
+> * * ping ip_address_of_gateway
+
+> ## 2. Inspect the results in Wireshark
+>
+> * Click on the ICMP Ping Request packet
+> * Record: What are the source and destination MAC addresses
+> * Click on the ICMP Ping Response packet
+> * Record: What are the source and destination MAC addresses
+> * Answer Question: What is the MAC address of your workstation's NIC? What is the MAC address of the Default Gateway Router interface (NIC)?
+
+
+
+
+
