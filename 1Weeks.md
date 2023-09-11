@@ -8,7 +8,7 @@
 
 ## Week 2: OSI and TCP/IP Models
 
-> Notes  
+> [Notes](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Notes2)  
 >
 > [Lab 2-1](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Lab-2%E2%80%901) 
 >
