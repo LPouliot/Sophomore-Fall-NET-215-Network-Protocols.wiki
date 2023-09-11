@@ -12,6 +12,6 @@
 >
 > [Lab 2-1](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Lab-2%E2%80%901) 
 >
-> Lab 2-2 
+> [Lab 2-2](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Lab-2%E2%80%902)
 
 ***
