@@ -89,11 +89,49 @@
 ![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/cda597ea-21b9-48a1-949a-db87951a7796)
 ![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/ecf8df99-612d-4f26-b026-b0e6afc82f88)
 >
-### Request Example:
+> ### Request Example:
 ![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/6cfd21fe-3d01-46e1-a801-9a641d77325e)
 >
-### Response Example:
+> ### Response Example:
 ![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/cc82136a-159c-40f3-b5b5-b3e8fc6d89ec)
+
+## Ethernet 
+> ### What is Ethernet
+> * Not a cable, but a communications paradigm/protocol 
+> * Used in Bus, Star, and "Star" like topologies 
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/3c0e71d8-f525-424e-b036-9fd2aa50cea0)
+> * Protocol check 
+> ** Line is checked to see if it's clear, if so, a message sent
+> * If 2 computers send at the same time -> collision
+> * Back off for random time and resend 
+> 
+> ### Protocols and Headers
+> * What info do 2 network nodes needs to communicate 
+> ** Source and destination address 
+> ** What to do with the data sent 
+> ** What info would be in an Ethernet Header 
+> 
+> ### Ethernet Frame Format 
+> * The tern frame format refers to the way a packet is organized 
+> ** Including details such as the size and meaning of the individual fields
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/3b18b8bf-d1ca-4c24-8d80-05b2dff3c6a5)
+>
+> ### What are the addresses used in the Ethernet Header
+> * MAC addresses (Media Access Control)
+> * 6 bytes - hex
+> ** First 3 bytes are the manufacturer address (Dell)
+> *** OUI
+> ** Last 3 uniquely identify the device 
+> *** Vendor/address 
+>
+> ### OUI (Organization Unit Identifier
+> * First 25 bits of a MAC address for a network-connected device, which shows the specific vendor for that device.
+> * IEEE assigns OUIs to vendors 
+> * 2nd 24 bits of MAC is the unique serial assigned to the device by the manufacturer
+>
+> ###  Ethernet Type Field 
+
+
 
 
 
