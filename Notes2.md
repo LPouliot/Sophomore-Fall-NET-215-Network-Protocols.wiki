@@ -4,8 +4,8 @@
 
 # ARP Intro 
 ## Address Resolution Protocol 
-
-## Need for Address Resolution
+>
+> ### Need for Address Resolution
 > * Layer 2 Addresses
 > ** IEEE 802 MAC addresses
 > ** used for _**local**_ transmissions between **hardware devices** that **can communicate directly** 
@@ -18,11 +18,25 @@
 > ** At each hop, an actual transmission occurs at the physical and data link layers using MAC addresses 
 > ** The same happens for each hop, until finally, the router nearest the destination sends to the destination using its data link (MAC) address 
 >
-
-### Address Resolution
-
-
-
+> ### Address Resolution
+> * Translation from a computer's IP address to an equivalent hardware address is known as _**address resolution**_
+> ** and IP address is said to be resolved to the correct MAC address 
+> * Address resolution is local to a network
+> 
+> * The basic operation of ARP involves **encoding the IP address of the intended recipient in a broadcast message**
+> * It is sent on a **local network** to allow the intended recipient of an IP datagram to **respond to the source with its data link layer address**
+>
+> **This is done using a simple request and reply method** 
+> 
+> ### ARP Order of Request 
+> * 1) An Address Resolution Protocol transaction begins when a source device on an IP  network has an IP datagram to send 
+> * 2) It must first decide whether the destination device is on the local network or a distant network.
+> * 3) If on local, it will broadcast asking for the MAC address of the destination's IP.
+> * 4) If on a distant network, it will broadcast asking for the MAC address of the default gateway's (router's) IP.
+>
+> ### ARP and Default Gateways
+> * When a host needs to communicate with a system on a different network- needs MAC of the Default Gateway 
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/409e5ca5-37a2-4fe6-b6d4-84fbc3c0e3f2)
 
 
 # ARP Caching 
