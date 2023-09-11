@@ -55,7 +55,7 @@
 >
 > * Along with **reducing network traffic**, caching also ensures the **resolution of commonly used addresses is fast.**
 >
-> ## ARP Caching and Message Processing
+> ### ARP Caching and Message Processing
 >
 > * Sending an ARP request for each datagram is inefficient
 > ** Three frames traverse the network for each datagram (an ARP request, ARP response, and the data datagram itself)
@@ -67,8 +67,8 @@
 > * ARP manages the table as a cache 
 > ** The oldest entry is removed whenever the table runs out of space or after an entry has not been updated for a long period of time
 > ** ARP starts by searching the case when it needs to bind an address 
-
-## ARP Cache 
+>
+> ### ARP Cache 
 >
 > * ARP Info
 > ** Kept in an ARP cache in memory on most operating systems 
