@@ -142,6 +142,59 @@
 > * There are a number of protocols possible, but the most common to see on the data network are:
 ![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/4fd0382b-f7a6-437e-9299-749789245680)
 
+## MAC ARP Spoofing
+>
+> ### MAC spoofing
+> * MAC addresses are meant to be "unique" but they are easily changed and rarely verified. 
+> ** Bypass MAC-based network access controls (switches and/or wireless AP's may restrict access to registered MACs only)
+> ** Impersonating another user/system ( harder to trace actions to user/system ) 
+> ** Denial of Service / DoS ( Can cause network issues and potentially prevent access to the system from being spoofed )
+> ** Redirect Traffic ( Spoofing default gateway or server can result in traffic being redirected to the attacker )
+>
+> ### ARP Spoofing 
+> * A malicious actor sends falsified ARP messages over a local area network
+> * This results in the linking of an attacker's MAC address with the IP address of a legitimate computer for a server on the network
+> * The attacker's MAC address will begin receiving any data that is intended for that IP address 
+> * ARP spoofing attacks can only occur on local area networks (within layer 2 Broadcast Domain)
+> * ARP spoofing does not requite the attacker to change their MAC address, just need to convince the victim that the attacker's MAC is what they want.
+> 
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/ee8534ff-fa4c-4b3c-bc69-7108537bc6ea)
+>
+> * If both the default gateway a n d the attacker respond to an ARP request for the gateway- why does the victim choose the attacker's MAC
+> * Gratuitous ARP 
+> ** Basically an ARP response that never had a request for it and is how more ARP spoofing programs work.
+> ** Used legitimately if an IP or MAC address changes so ARP tables of other hosts can be updated 
+> ** Spoofing exploits that by sending out lots of Gratuitous ARP packets 
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/ef484083-ced8-43e0-ac43-7c1fd54f6650)
+>
+> ### ARP Spoofing Effects 
+> * Denial-of-serve attacks:
+> ** Use ARP spoofing to link many many IP addresses with a single target's MAC address
+> ** Traffic that is intended for many different IP addresses will be redirected to the target's MAC address, overloading the target with traffic 
+> * Session hijacking:
+> ** Can use ARP spoofing to steal session IDs, grading attackers to private systems and data 
+> * Man-In-The-Middle attacks:
+> ** Rely on ARP spoofing to intercept and modify traffic between victims. 
+
+
+## Preventing ARP Spoofing 
+>
+> ### Preventing 
+> * Layer 2 Switches:
+> ** Use a table of MAC addresses to physical port mappings 
+> ** Many switches include features to protect against ARP spoofing 
+> * Static Mappings 
+> ** Associates an IP address to a MAC address on a specific port 
+> ** Switch will not allow that MAC used on other ports 
+>
+> ### Dynamic ARP Inspection (DAI)
+> * A security feature that rejects invalid and malicious ARP packets 
+> * relies on DHCP snooping on the switch 
+> ** DHCP is the service that dynamically assigns IP addresses to hosts 
+> ** "DHCP Snooping" listens to the DHCP message exchanges and builds a database of MAC, IP addresses, and physical port
+> * When DAI is enabled:
+> ** The switch drops ARP packet if the sender MAC address and sender IP address do not match an entry in the DHCP snooping bindings database
 
 
 
