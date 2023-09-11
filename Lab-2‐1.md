@@ -27,7 +27,19 @@ TWO) Inspect the results in Wireshark
 > * Record: What are the source and destination MAC addresses
 > * Answer Question: What is the MAC address of your workstation's NIC? What is the MAC address of the Default Gateway Router interface (NIC)?
 
-
+## II. Observe a simple capture - Ping outside LAN  IP addresses
+>
+> * Repeat the Wireshark capture of a ping - but this time use the IP address  34.174.229.22
+> * Inspect the results in Wireshark
+> * Click on the ICMP Ping Request packet
+> * Record: What are the source and destination MAC addresses
+> * Answer Question:  What is the MAC address of  34.174.229.22? 
+> * Repeat the Wireshark capture of a ping - but this time use the IP address of your neighbor's workstation (someone on the same network as you)
+> * Note: the ping may fail, but capture anyway
+> * Inspect the results in Wireshark
+> * Click on the ICMP Ping Request packet
+> * Record: What are the source and destination MAC addresses
+> * Answer Question:  What is the MAC address of your neighbor's PC? If the ping failed. what do you think might be the cause?
 
 
 
