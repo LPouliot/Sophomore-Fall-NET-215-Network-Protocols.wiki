@@ -130,6 +130,15 @@
 > * 2nd 24 bits of MAC is the unique serial assigned to the device by the manufacturer
 >
 > ###  Ethernet Type Field 
+> * Type field in an Ethernet Frame allows a given computer to have many protocols operating simultaneously 
+> * Similar to other protocol headers- The **type field** indicates which protocol to send next 
+> * 2 Byte Field after the Destination and Source MAC address 
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/c367265c-4b16-4e41-b0ee-f5e675ff4bdb)
+>
+> ### EtherType Field in Ethernet Header
+> * There are a number of protocols possible, but the most common to see on the data network are:
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/4fd0382b-f7a6-437e-9299-749789245680)
+
 
 
 
