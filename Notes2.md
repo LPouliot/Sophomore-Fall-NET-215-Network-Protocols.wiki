@@ -2,6 +2,29 @@
 
 ***
 
+# ARP Intro 
+## Address Resolution Protocol 
+
+## Need for Address Resolution
+> * Layer 2 Addresses
+> ** IEEE 802 MAC addresses
+> ** used for _**local**_ transmissions between **hardware devices** that **can communicate directly** 
+> ex: NIC to NIC 
+> 
+> * Layer 3 addresses 
+> ** Allows for _**indirectly**_ connected devices (on diff. networks) 
+> 
+> * When you send a request using IP, it is sent one hop at a time, from one physical network to the next
+> ** At each hop, an actual transmission occurs at the physical and data link layers using MAC addresses 
+> ** The same happens for each hop, until finally, the router nearest the destination sends to the destination using its data link (MAC) address 
+>
+
+### Address Resolution
+
+
+
+
+
 # ARP Caching 
 
 ## ARP and Performance/Efficiency 
@@ -34,6 +57,7 @@
 > ** ARP starts by searching the case when it needs to bind an address 
 
 ## ARP Cache 
+>
 > * ARP Info
 > ** Kept in an ARP cache in memory on most operating systems 
 >
@@ -47,15 +71,15 @@
 
 
 # ARP Message Format
-
+>
 ![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/d4642aa6-010b-4bd0-97a2-06743240603d)
 ![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/fff51b5e-c9c8-44e7-a2f0-1a645a5c8a59)
 ![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/cda597ea-21b9-48a1-949a-db87951a7796)
 ![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/ecf8df99-612d-4f26-b026-b0e6afc82f88)
-
+>
 ### Request Example:
 ![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/6cfd21fe-3d01-46e1-a801-9a641d77325e)
-
+>
 ### Response Example:
 ![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/cc82136a-159c-40f3-b5b5-b3e8fc6d89ec)
 
