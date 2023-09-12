@@ -18,7 +18,7 @@
 
 ##  Week 3: Layer 2 Addressing and ARP 
 
-> [Notes]
+> [Notes](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Notes3)
 >
 > [Lab 3-1]
 >
