@@ -20,7 +20,7 @@
 
 > [Notes](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Notes3)
 >
-> [Lab 3-1]
+> [Lab 3-1](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Lab-3%E2%80%901)
 >
 > [Lab 3-2]
 
