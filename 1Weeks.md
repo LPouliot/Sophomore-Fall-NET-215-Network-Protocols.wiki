@@ -25,3 +25,73 @@
 > [Lab 3-2](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Lab-3%E2%80%902)
 
 *** 
+
+##  Week 4: Layer 3 IP Addressing and Headers
+
+> [Notes]() 
+>
+> [Lab ]()
+>
+> [Lab ]()
+
+*** 
+
+##  Week 5: 
+
+> [Notes]()
+>
+> [Lab ]()
+>
+> [Lab ]()
+
+*** 
+
+##  Week 6: 
+
+> [Notes]()
+>
+> [Lab ]()
+>
+> [Lab ]()
+
+*** 
+
+##  Week 7: 
+
+> [Notes]()
+>
+> [Lab ]()
+>
+> [Lab ]()
+
+*** 
+
+##  Week 8: 
+
+> [Notes]()
+>
+> [Lab ]()
+>
+> [Lab ]()
+
+*** 
+
+##  Week 9: 
+
+> [Notes]()
+>
+> [Lab ]()
+>
+> [Lab ]()
+
+*** 
+
+##  Week 10: 
+
+> [Notes]()
+>
+> [Lab ]()
+>
+> [Lab ]()
+
+*** 
