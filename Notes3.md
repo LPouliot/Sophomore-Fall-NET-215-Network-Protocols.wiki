@@ -116,10 +116,133 @@
 > * * Designed as a health and maintenance protocol 
 > * * Not interested in carrying user data- Just system messages 
 > * Ping Command typically uses ICMP messages
-ICMP contains Two message Types:
-Messages used to report errors 
-Messages used to obtain info
-Echo Request and
+> * ICMP contains Two message Types:
+> * * Messages used to report errors 
+> * * Messages used to obtain info
+> * Echo Request and Echo Reply Obtain Information:
+> * * Used by the ping application to test connectivity 
+> * * When a host receives an echo request message ICMP software on a host or router sends an echo reply that carries the same data as the request 
+> * Errors:
+> * * Time Exceeded and Destination Unreachable report errors when a datagram cannot be delivered successfully 
+> * * A destination is unreachable if no route exists to the address
+> * * A datagram times out if 
+> * * * Either the TTL count in the head expires
+> * * * Fragments of the datagram do not arrive before the timer expires 
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/19c255be-904d-463b-b1fb-8508c6e8de5d)
+>
+> ## ICMP Header
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/8083b985-9fc5-4293-bc5d-1f23044bb43b)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/f614cd5d-db7e-4efa-934b-1f75b923535d)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/1af4e28c-5124-4f1e-a9c2-d93a072dc3eb)
+
+
+## OSPF 
+> ## Link State Routing Protocols 
+> * More scalable method of IGP
+> * Routers figure out who their neighbors are
+> * After initial convergence:
+> * * Only send hello's (keep-alives)
+> * * Link State updates with changes 
+> * Uses more advanced route-selection methods (notably- **Bandwith**)
+> * **Open Shortest Path First (OSPF) is most popular IGP**
+>
+> ## OSPF and Link State Advertisements 
+> * Adjacent Routers:
+> * Send "Hello" messages to each other every 10 seconds (default)
+> * Changes (such as new network info from R1) are propagated through Link State Advertisements (LSAs) as needed 
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/dc83d95f-bd77-4426-8e39-d22ecde96ab2)
+>
+> ## EX of OSPF LSA
+> * LSA for announcing a network 
+> * * Network 10.4.0.0/22
+> * * Advertised by router 3.3.3.3
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/65b8df6f-e359-496f-9479-80a1385a13ca)
+
+## RIPv2 
+> ## Routing Information Protocol (RIP)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/cdecb860-c10a-4246-81e6-f767fd95e163)
+>
+> * **RIPv2:**
+> * * Routers send out broadcasts/multicasts with their routing table 
+> * * Other routers listen, and update their tables accordingly 
+> * * Typically send tables every 30-60 seconds
+> * RIP is a **Distance Vector** Routing Protocol:
+> * * Routing preference is based solely on Hops (How many routers between networks)
+> * PRO: Very easy to configure (Great for simple/smaller networks)
+> * CON: Noisy (lots of broadcasts), slow to converge, does not scale to large or complex networks 
+>
+> ## RIPv2 - IGP
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/06efd2c7-141b-4d5c-992c-e75c4cdc0856)
+>
+> ## RIPV2 Protocol 
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/c9016361-3731-492c-a292-400e626edc1d)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/fb51c249-f5e7-44e9-b09e-8e48c49da697)
+
+## Routing Intro
+> ## Demon Spawn
+> * PC0 could not spring PC2
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/246e84bc-9d4d-4fe1-9c19-465c5d94fc15)
+>
+> * We connected the two routers 
+> * by adding their interfaces to another network
+> * We can call that network net 5
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/0ae43795-7a1b-418d-99b9-0ac9019bf9ea)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/1732b91c-1444-4875-802d-395e8a26cd1e)
+>
+> ## The Answer: Routing 
+> * Routers are devices that transfer packets between different networks
+> * * These generally serve as the boundaries between networks
+> * IP networks use the Net ID portion of the IP address to identify the specific network
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/3a198bde-9c1f-4b1d-b7e8-0812c97d8cff)
+>
+> * Routers inspect the Layer 3 header of packets 
+> * Makes decisions based on the IP address info in the packet
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/70680227-defd-479c-b2a4-deba030e19b5)
+
+## Routing Tables
+> ## Routing Tables
+> * To determine where to send a packet, routers will consult a routing table that contains the forwarding guidelines that the router should follow.
+> * Routing table entries requite 4 pieces of info:
+> * * **Network Address:** The address of a network
+> * * **Subnet Mask:** The subnet mask for the given network
+> * * **Next Hop:** The IP address of a neighboring router it should send packets within the given network to
+> * * **Interface:** The router's own physical interface that it can send the packet out of to reach the Next Hop
+>
+> ## Routing Tables
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/700e8767-a8b6-4a7d-809f-eefe8228426e)
+>
+> * Routing tables may also have other data items:
+> * * **Distance** (how many hops to the network)
+> * * **Preference** (If there are more than one entries for same route)
+> * Note that the router does not need to know the whole path to the destination, it just needs to know the next router
+>
+> ## Routing Tables vs. Switch Tables
+> * Switching is **Layer 2**:
+> * * Look at the Layer 2 headers and monitor the MAC address
+> * * Switches keep track of MAC addresses and the ports they are on 
+> * * Will forward packets to the appropriate port based on MAC
+> * Routing is **Layer 3**:
+> * * Builds table of Network IDs and the IP of the next router in that direction
+> * * Inspects packets for NetID of IP address and forwards to the next router on the way 
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/76e5e7b7-e51f-4f20-9e10-387381f173a5)
+
 
 
  
