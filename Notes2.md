@@ -102,34 +102,42 @@
 ## Ethernet 
 > ### What is Ethernet
 > * Not a cable, but a communications paradigm/protocol 
+>
 > * Used in Bus, Star, and "Star" like topologies 
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/3c0e71d8-f525-424e-b036-9fd2aa50cea0)
 >
 > * Protocol check 
-> ** Line is checked to see if it's clear, if so, a message sent
+>
+> * * Line is checked to see if it's clear, if so, a message sent
+>
 > * If 2 computers send at the same time -> collision
+>
 > * Back off for random time and resend 
 > 
 > ### Protocols and Headers
 > * What info do 2 network nodes needs to communicate 
-> ** Source and destination address 
-> ** What to do with the data sent 
-> ** What info would be in an Ethernet Header 
+>
+> * * Source and destination address 
+>
+> * * What to do with the data sent 
+>
+> * * What info would be in an Ethernet Header 
 > 
 > ### Ethernet Frame Format 
 > * The tern frame format refers to the way a packet is organized 
-> ** Including details such as the size and meaning of the individual fields
+>
+> * * Including details such as the size and meaning of the individual fields
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/3b18b8bf-d1ca-4c24-8d80-05b2dff3c6a5)
 >
 > ### What are the addresses used in the Ethernet Header
 > * MAC addresses (Media Access Control)
 > * 6 bytes - hex
-> ** First 3 bytes are the manufacturer address (Dell)
-> *** OUI
-> ** Last 3 uniquely identify the device 
-> *** Vendor/address 
+> * * First 3 bytes are the manufacturer address (Dell)
+> * * * OUI
+> * * Last 3 uniquely identify the device 
+> * * * Vendor/address 
 >
 > ### OUI (Organization Unit Identifier
 > * First 25 bits of a MAC address for a network-connected device, which shows the specific vendor for that device.
@@ -150,10 +158,10 @@
 >
 > ### MAC spoofing
 > * MAC addresses are meant to be "unique" but they are easily changed and rarely verified. 
-> ** Bypass MAC-based network access controls (switches and/or wireless AP's may restrict access to registered MACs only)
-> ** Impersonating another user/system ( harder to trace actions to user/system ) 
-> ** Denial of Service / DoS ( Can cause network issues and potentially prevent access to the system from being spoofed )
-> ** Redirect Traffic ( Spoofing default gateway or server can result in traffic being redirected to the attacker )
+> * * Bypass MAC-based network access controls (switches and/or wireless AP's may restrict access to registered MACs only)
+> * * Impersonating another user/system ( harder to trace actions to user/system ) 
+> * * Denial of Service / DoS ( Can cause network issues and potentially prevent access to the system from being spoofed )
+> * * Redirect Traffic ( Spoofing default gateway or server can result in traffic being redirected to the attacker )
 >
 > ### ARP Spoofing 
 > * A malicious actor sends falsified ARP messages over a local area network
@@ -166,39 +174,39 @@
 >
 > * If both the default gateway a n d the attacker respond to an ARP request for the gateway- why does the victim choose the attacker's MAC
 > * Gratuitous ARP 
-> ** Basically an ARP response that never had a request for it and is how more ARP spoofing programs work.
-> ** Used legitimately if an IP or MAC address changes so ARP tables of other hosts can be updated 
-> ** Spoofing exploits that by sending out lots of Gratuitous ARP packets 
+> * * Basically an ARP response that never had a request for it and is how more ARP spoofing programs work.
+> * * Used legitimately if an IP or MAC address changes so ARP tables of other hosts can be updated 
+> * * Spoofing exploits that by sending out lots of Gratuitous ARP packets 
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/ef484083-ced8-43e0-ac43-7c1fd54f6650)
 >
 > ### ARP Spoofing Effects 
 > * Denial-of-serve attacks:
-> ** Use ARP spoofing to link many many IP addresses with a single target's MAC address
-> ** Traffic that is intended for many different IP addresses will be redirected to the target's MAC address, overloading the target with traffic 
+> * * Use ARP spoofing to link many many IP addresses with a single target's MAC address
+> * * Traffic that is intended for many different IP addresses will be redirected to the target's MAC address, overloading the target with traffic 
 > * Session hijacking:
-> ** Can use ARP spoofing to steal session IDs, grading attackers to private systems and data 
+> * * Can use ARP spoofing to steal session IDs, grading attackers to private systems and data 
 > * Man-In-The-Middle attacks:
-> ** Rely on ARP spoofing to intercept and modify traffic between victims. 
+> * * Rely on ARP spoofing to intercept and modify traffic between victims. 
 
 
 ## Preventing ARP Spoofing 
 >
 > ### Preventing 
 > * Layer 2 Switches:
-> ** Use a table of MAC addresses to physical port mappings 
-> ** Many switches include features to protect against ARP spoofing 
+> * * Use a table of MAC addresses to physical port mappings 
+> * * Many switches include features to protect against ARP spoofing 
 > * Static Mappings 
-> ** Associates an IP address to a MAC address on a specific port 
-> ** Switch will not allow that MAC used on other ports 
+> * * Associates an IP address to a MAC address on a specific port 
+> * * Switch will not allow that MAC used on other ports 
 >
 > ### Dynamic ARP Inspection (DAI)
 > * A security feature that rejects invalid and malicious ARP packets 
 > * relies on DHCP snooping on the switch 
-> ** DHCP is the service that dynamically assigns IP addresses to hosts 
-> ** "DHCP Snooping" listens to the DHCP message exchanges and builds a database of MAC, IP addresses, and physical port
+> * * DHCP is the service that dynamically assigns IP addresses to hosts 
+> * * "DHCP Snooping" listens to the DHCP message exchanges and builds a database of MAC, IP addresses, and physical port
 > * When DAI is enabled:
-> ** The switch drops ARP packet if the sender MAC address and sender IP address do not match an entry in the DHCP snooping bindings database
+> * * The switch drops ARP packet if the sender MAC address and sender IP address do not match an entry in the DHCP snooping bindings database
 
 
 
