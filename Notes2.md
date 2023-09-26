@@ -7,7 +7,9 @@
 >
 > ### Need for Address Resolution
 > * Layer 2 Addresses
+>
 > * * IEEE 802 MAC addresses
+>
 > * * used for _**local**_ transmissions between **hardware devices** that **can communicate directly** 
 > ex: NIC to NIC 
 > 
