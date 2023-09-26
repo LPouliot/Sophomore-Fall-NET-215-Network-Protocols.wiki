@@ -36,7 +36,7 @@
 
 *** 
 
-##  Week 5: 
+##  Week 5: Lists & Other Data types
 
 > [Notes]()
 >
