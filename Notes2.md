@@ -17,8 +17,10 @@
 > ** Allows for _**indirectly**_ connected devices (on diff. networks) 
 > 
 > * When you send a request using IP, it is sent one hop at a time, from one physical network to the next
-> ** At each hop, an actual transmission occurs at the physical and data link layers using MAC addresses 
-> ** The same happens for each hop, until finally, the router nearest the destination sends to the destination using its data link (MAC) address 
+>
+> * * At each hop, an actual transmission occurs at the physical and data link layers using MAC addresses 
+>
+> * * The same happens for each hop, until finally, the router nearest the destination sends to the destination using its data link (MAC) address 
 >
 > ### Address Resolution
 > * Translation from a computer's IP address to an equivalent hardware address is known as _**address resolution**_
