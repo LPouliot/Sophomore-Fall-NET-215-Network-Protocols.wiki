@@ -1,5 +1,10 @@
 # Welcome to the Sophomore-Fall-NET-215-Network-Protocols wiki!
-> # And more from the Fall Semester 
+
+# [Weeks](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/1Weeks)
+
+***
+
+## And more from the Fall Semester 
 
 ## [ViewPortal](https://elearning.champlain.edu/kb/virtual-desktop-infrastructure-vdi/)
 
@@ -8,7 +13,5 @@
 ## [Cyber Guide](https://cybersecurityguide.org/)
 
 ***
-
-# [Weeks](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/1Weeks)
 
 ## Google Notes during class:
