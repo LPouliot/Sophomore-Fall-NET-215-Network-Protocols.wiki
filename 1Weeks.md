@@ -38,7 +38,7 @@
 
 ##  Week 5: Lists & Other Data types
 
-> [Notes]()
+> [Notes](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Notes5)
 >
 > [Lab 5](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Lab-5)
 
