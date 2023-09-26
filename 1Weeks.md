@@ -26,9 +26,9 @@
 
 *** 
 
-##  Week 4: Layer 3 IP Addressing and Headers
+##  Week 4: Decision Structures
 
-> [Notes]() 
+> [Notes](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Notes3) 
 >
 > [Lab ]()
 >
