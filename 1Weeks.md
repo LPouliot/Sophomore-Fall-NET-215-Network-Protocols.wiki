@@ -36,7 +36,7 @@
 
 *** 
 
-##  Week 5: Lists & Other Data types
+##  Week 5: IP Addressing / **Quiz 1**
 
 > [Notes](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Notes5)
 >
