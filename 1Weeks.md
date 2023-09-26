@@ -26,7 +26,7 @@
 
 *** 
 
-##  Week 4: Decision Structures
+##  Week 4: Layer 3 IP Addressing and Headers
 
 > [Notes]() 
 >
