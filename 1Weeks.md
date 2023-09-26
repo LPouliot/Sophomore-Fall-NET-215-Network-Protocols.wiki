@@ -28,7 +28,7 @@
 
 ##  Week 4: Layer 3 IP Addressing and Headers
 
-> [Notes]() 
+> [Notes](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Notes4) 
 >
 > [Lab 4-2](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Lab-4%E2%80%902)
 >
@@ -40,7 +40,7 @@
 
 > [Notes]()
 >
-> [Lab ]()
+> [Lab 5]()
 
 *** 
 
