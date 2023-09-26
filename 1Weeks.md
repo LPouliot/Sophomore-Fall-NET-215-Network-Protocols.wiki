@@ -30,9 +30,7 @@
 
 > [Notes](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Notes3) 
 >
-> [Lab ]()
->
-> [Lab ]()
+> [Lab 4]()
 
 *** 
 
@@ -40,9 +38,7 @@
 
 > [Notes]()
 >
-> [Lab ]()
->
-> [Lab ]()
+> [Lab 5]()
 
 *** 
 
