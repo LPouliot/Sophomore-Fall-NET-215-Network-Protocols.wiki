@@ -115,6 +115,155 @@
 > 224.0.0.0/4 Multicast 
 
 
+## `Classful Addressing`
+
+> ## Classful Addressing
+>
+> IPv4 was originally designed to have 5 default subnet masks- or **classes:**
+>
+> * based on the **first 4 bits** in the IP address
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/2f032896-a9cf-4575-be68-e0ec8982a84c)
+
+
+> ## Classes
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/71e4282f-7220-4342-9b59-bb70f25b9877)
+
+
+> ## Original Classes of IP Addresses
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/dbc2cb08-4c88-40e0-9130-7645fbc84bd9)
+
+
+> ## Subnet and Classless Addressing 
+>
+> As the Internet grew the original classful addressing scheme became a limitation. For Example: 
+> 
+> * Assigned a class B address:
+>
+> * The includes 65536 addresses
+>
+> * So 635536 addresses went unused 
+>
+> Only ~2.1 Million Networks can be assigned which contributed to IPv4 Address Exhaustion
+>
+> Classes Inter-Domain Routing (CIDR) was introduced by IETE (?) in 1993 to address the limitations of Classful Addressing 
+
+
+> ## Classes Inter-Domain Routing
+>
+> CIDR is based on the **Variable-length subnet masking (VLSM)**
+>
+> * Allows the specification of arbitrary-length subnet masks (**aka prefix**)
+>
+> * **CIDR notation**
+>
+> * * IP Network addresses written with a suffix indicating **the number of bits of the prefix** EX: _192.0.2.0/24_ and _153.104.18.0/22_
+>
+> * * Basically, the prefix is the number of bites used for the Network portion of the IP address
+
+
+## `Creating Subnet With VLSM`
+
+
+> ## VLSM Tables - Knowing the Increments 
+>
+> As we see with /23, there are certain patterns that can help us figure out network addresses:
+>
+> /23 - 3rd octet increment of 2 (always even) 
+>
+> /22 - 3rd octet increment of 4 (always multiple of 4)
+>
+> /21 - 3rd octet increment of 8 (always multiple of 8)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/b12aa8d4-93f3-48f2-b2f0-f73911b61417)
+
+
+> ## Subnetting Techniques: Divide in Half Method
+>
+> Another technique to figure out the subnets:
+>
+> Whenever you want to divide a network in half, move the netmask to the right by one>
+>
+> Each resulting subnet will have half as many possible nodes>
+>
+> Keep dividing in half until you reach the desired number
+
+
+> ## Subnetting Patterns 
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/790287cf-a7b9-4f4c-8230-e5c08185c84e)
+
+
+> ## Divide in Half Method (continued)
+>
+> Interpreting network addresses becomes more difficult with subnetting 
+>
+> In radiation class C address:
+>
+> * 192.168.1.**2**  255.255.255.0
+> 
+> * 192.168.1.0 is the network address
+>
+> * **2 is the host address **
+>
+> 192.168.1.**130**  255.255.255.0
+>
+> * 192.168.1.0 is the network address
+>
+> * **130 is the host address**
+
+
+> ## But if we divided that network in half
+>
+> 192.168.1.0  255.255.255.255.128  or /25
+> 
+> we now have 2 networks 
+>
+> 
+> 192.168.1.0  255.255.255.255.128
+>
+> and
+>
+> 192.168.1.128  255.255.255.255.128
+
+
+> ## 192.168.1.0 Divide in Half
+>
+> Netmask 255.255.255.192 or /25
+>
+> * 11111111.1111111.11111111.00000000
+>
+> * **"lower"** Subnet 
+> 
+> * 11000000.10101000.00000001.00000010
+>
+> * 192     .168     .1       .128
+>
+> * * Host Range: 192.168.1.129-254
+
+
+> ## Network and Host Address 
+>
+> 192.168.1.0 - 127
+>
+> * The useable nodes are .1-.126
+>
+> * 192.168.1.24  255.255.255.128 or /25
+>
+> * The network address is still 192.168.1.2 and the host address is still **2**
+>
+> This changes for the upper subnet:
+>
+> * 192.168.1.128-255
+>
+> * Useable addresses .129-254
+>
+> * Network addresses 192.168.1.128
+>
+> * So for 192.168.1.**130**, the network address is 192.168.1.128 and the host address is: ? 
+
 
 
 
