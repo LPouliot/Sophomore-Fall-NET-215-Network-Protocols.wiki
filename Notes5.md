@@ -2,7 +2,7 @@
 
 ***
 
-# `Subnetting Intro`  
+## `Subnetting Intro`  
 
 > ## Subnetting
 >
