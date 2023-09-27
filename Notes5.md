@@ -2,7 +2,8 @@
 
 ***
 
-## `Subnetting Intro`  
+# `Subnetting Intro`  
+
 > ## Subnetting
 >
 > Organizations are "assigned" a network address to use on the Internet 
@@ -50,6 +51,7 @@
 >
 > **Red: Host ID**
 
+
 > ## Champlain Network Assignment pt.3
 >
 > With /24 (or 255.255.255.0) as the mask, each of these is now different networks
@@ -76,7 +78,7 @@
 
 > ## Champlain Network Assignment pt.4
 >
-216.93.144.0/20 assigned to Champlain
+> 216.93.144.0/20 assigned to Champlain
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/aa62d480-caec-436f-af9a-9e04f0291323)
 >
@@ -85,6 +87,38 @@
 > All of our system's IP addresses have to use the same first 20 bits
 >
 > For Hosts- we can use the remaining 12 however we want
+
+
+> ## Subnet Table:
+> 
+> How many Host IPs can be assigned
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/c79b52bb-92a3-443d-b994-115b76fad9ef)
+
+
+> ## Private and Reserved IP Ranges
+>
+> Private Ranges to not routable on Internet 
+>
+> * 10.0.0.0/8
+>
+> * 172.16.0.0/12
+>
+> * 192.168.0.0/16
+>
+> Reserved Ranges 
+>
+> 127.0.0.0/8 Loopback
+>
+> 169.254.0.0/16 Link-Local Host Only
+>
+> 224.0.0.0/4 Multicast 
+
+
+
+
+
+
 
 
 
