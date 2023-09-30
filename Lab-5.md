@@ -9,36 +9,36 @@
 
 
 **Octet**
-128’s, 64’s, 32’s, 16’s, 8’s, 4’s, 2’s, 1’s
+> 128’s, 64’s, 32’s, 16’s, 8’s, 4’s, 2’s, 1’s
 
-**DEC:** 153.104.28.14/23 (subnet mask 255.255.254.0)
-**Bin IP:** 10011001.11010000.00011100.00001110
-**Mask:** 11111111.11111111.11111110.00000000
+> * **DEC:** 153.104.28.14/23 (subnet mask 255.255.254.0)
+> * **Bin IP:** 10011001.11010000.00011100.00001110
+> * **Mask:** 11111111.11111111.11111110.00000000
 
-**DEC:** 129.170.162.100/26 (subnet mask 255.255.255.192)
-**Bin IP:** 10000001.10101010.10100010.11001000
-**Mask:** 11111111.11111111.11111111.11000000
+> * **DEC:** 129.170.162.100/26 (subnet mask 255.255.255.192)
+> * **Bin IP:** 10000001.10101010.10100010.11001000
+> * **Mask:** 11111111.11111111.11111111.11000000
 
-**DEC:** 216.93.152.211/22 (subnet mask 255.255.252.0)
-**Bin IP:** 11011000.1011101.10011000.11010011
-**Mask:** 11111111.11111111.11111100.00000000
+> * **DEC:** 216.93.152.211/22 (subnet mask 255.255.252.0)
+> * **Bin IP:** 11011000.1011101.10011000.11010011
+> * **Mask:** 11111111.11111111.11111100.00000000
 
 ### Challenge 2: 
 `CIDR Notation to Dotted Decimal (4 points total)`
 `Given the following subnet masks in CIDR (or “slash”) notation, what is the mask in dotted decimal notation?`
 
-A. /20		Dotted Decimal =  11111111.11111111.11110000.00000000
-B. /26		Dotted Decimal =  11111111.11111111.11111111.11000000
-C. /22		Dotted Decimal =  11111111.11111111.11111100.00000000
-D. /30		Dotted Decimal =  11111111.11111111.11111111.11111100
+> * A. /20		Dotted Decimal =  11111111.11111111.11110000.00000000
+> * B. /26		Dotted Decimal =  11111111.11111111.11111111.11000000
+> * C. /22		Dotted Decimal =  11111111.11111111.11111100.00000000
+> * D. /30		Dotted Decimal =  11111111.11111111.11111111.11111100
 
 
 `Given the following subnet masks in dotted decimal notation, what is the mask in CIDR (or “slash”) notation?`
 
-E. 255.255.224.0	CIDR Notation = /19
-F. 255.255.255.192	CIDR Notation = /26
-G. 255.255.255.252	CIDR Notation = /30 
-H. 255.255.248.0	CIDR Notation = /29
+> * E. 255.255.224.0	CIDR Notation = **/19**
+> * F. 255.255.255.192	CIDR Notation = **/26**
+> * G. 255.255.255.252	CIDR Notation = **/30** 
+> * H. 255.255.248.0	CIDR Notation = **/29**
 
 
 ### Challenge 3: 
