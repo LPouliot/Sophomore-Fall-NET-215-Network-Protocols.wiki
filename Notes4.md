@@ -93,7 +93,8 @@
 ![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/f29448b3-27e4-4f07-8654-7c86f665dd46)
 >
 > Converting Dotted Decimal to CIDR Notation:
-> Count the number of 1's in each octet 
+> Count the number of 1's in each octet
+> * Octet is the group of 8 digits in the total 32 digits. So  11111111.1111111.11111111.11111111 is Octet 1. Octet 2. Octet 3. Octet 4
 > * Ex. 255.255.192.0 --> **8** 1's in octets 1 and 2, **2** in octet 3, **0** in octet 4
 > Add the 1 counts together and add a slash!
 > * **8 + 8 + 2 + 0 = 18 --> /18**
