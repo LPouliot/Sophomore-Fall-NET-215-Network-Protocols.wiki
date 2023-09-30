@@ -268,7 +268,7 @@
 
 ## `Subnetting Examples`  
 
-> ## =Subnet Example One
+> ## Subnet Example One
 >
 > Network Address: 129.170.8.0/22 (Subnet Mask 255.255.252.0)
 > * Goal: Split this network into four equal-sized subnets 
@@ -276,6 +276,11 @@
 > How many bits do we need for our subnet ID?:
 > * 1 bit: Either 0 or 1 -> 2 possible subnets
 > * 2 bits: 00, 01, 10, 11 -> 4 possible subnets 
-> * 3 bits would give us 8 subnets, 4 gives us 16, etc. 
-
+> * 3 bits would give us 8 subnets, 4 would give us 16, etc. 
+> 
+> How many bits do we need for our subnet ID?: **2 bits**
+> * 129 in binary: 10000001 (128 + 1)
+> * 170 in binary: 10101010 (128 + 32 + 8 + 2)
+> * 8 in binary: 00001000 
+> * *  Binary IP: 100000001.1010101010.00001000.00000000
 
