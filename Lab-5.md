@@ -57,3 +57,13 @@
 
 > Situation #4: A sales department network with 400 hosts
 > * /9 (11111111.11111111.11111110.00000000)
+
+
+## Notes Taken:
+
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/1505ae10-3af5-4d41-9089-c97dead78068)
+>
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/f958a79a-f880-4514-b0db-23e2700ab426)
+
+
