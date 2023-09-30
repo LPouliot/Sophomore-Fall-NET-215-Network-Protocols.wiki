@@ -46,14 +46,14 @@
 `What would be the most efficient subnet mask for the following situations?`
 `You can put your answer in either CIDR notation or dotted decimal form.`
 
-Situation #1: A wireless network with 1,500 hosts
-* /11 (11111111.11111111.11111000.00000000)
+> Situation #1: A wireless network with 1,500 hosts
+> * /11 (11111111.11111111.11111000.00000000)
 
-Situation #2: A backbone network with 9 hosts
-* /4 (1111111.11111111.11111111.11110000)
+> Situation #2: A backbone network with 9 hosts
+> * /4 (1111111.11111111.11111111.11110000)
 
-Situation #3: A research lab with 54 hosts
-* /6 (11111111.11111111.11111111.11000000)
+> Situation #3: A research lab with 54 hosts
+> * /6 (11111111.11111111.11111111.11000000)
 
-Situation #4: A sales department network with 400 hosts
-* /9 (11111111.11111111.11111110.00000000)
+> Situation #4: A sales department network with 400 hosts
+> * /9 (11111111.11111111.11111110.00000000)
