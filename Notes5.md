@@ -264,10 +264,18 @@
 >
 > * So for 192.168.1.**130**, the network address is 192.168.1.128 and the host address is: ? 
 
+***
 
+## `Subnetting Examples`  
 
-
-
-
+> ## =Subnet Example One
+>
+> Network Address: 129.170.8.0/22 (Subnet Mask 255.255.252.0)
+> * Goal: Split this network into four equal-sized subnets 
+>
+> How many bits do we need for our subnet ID?:
+> * 1 bit: Either 0 or 1 -> 2 possible subnets
+> * 2 bits: 00, 01, 10, 11 -> 4 possible subnets 
+> * 3 bits would give us 8 subnets, 4 gives us 16, etc. 
 
 
