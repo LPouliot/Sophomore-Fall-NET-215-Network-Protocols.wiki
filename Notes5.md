@@ -283,4 +283,126 @@
 > * 170 in binary: 10101010 (128 + 32 + 8 + 2)
 > * 8 in binary: 00001000 
 > * *  Binary IP: 100000001.1010101010.00001000.00000000
+>
+> Binary IP: (**/24** with Subnet ID)
+> * Network                     Subnet Host
+> * 10000001  10101010  000010  00   00000000
+>
+> First Subnet: Subnet ID = 00 
+> * 10000001  10101010  000010**00** 00000000 -> 129.170.8.0 /24
+>
+> Second Subnet: Subnet ID = 01
+> * 10000001 10101010 0000100**1** 00000000 -> 129.179.9.0 /24
+>
+> Third Subnet: ID = 10
+> * 10000001 10101010 000010**10** 00000000 -> 129.170.10.0 /24
+>
+> Last(Fourth) Subnet: ID 11
+> * 10000001 10101010 000010**11** 00000000 -> 129.170.11.0 /24
+
+
+> ## Subnet Example Two
+>
+> Network Address: 129.170.8.0/24 (Subnet Mask 255.255.252.0)
+> * Goal: Split this network into four equal-sized subnets 
+>
+> How many bits do we need for our subnet ID?: **2 bits**
+> * 129 in binary: 10000001 (128 + 1)
+> * 170 in binary: 10101010 (128 + 32 + 8 + 2)
+> * 8 in binary: 00001000 
+>
+> IP Address: **/26** with subnet IP included 
+> * Network                     Subnet Host
+> * 10000001 10101010  00001000 00 000000 
+>
+> Subnet 1: ID = 00
+> * 10000001 10101010  0000100000 00000000 -> 129.170.8.0 /26
+> 
+> Subnet 2: ID = 01
+> * 10000001 10101010  0000100000 **01**000000 -> 129.170.8.64 /26
+>
+> Subnet 3: ID = 10
+> * 10000001 10101010  0000100000 **10**000000 -> 129.170.8.128 /26
+>
+> Subnet 4: ID = 11
+> * 10000001 10101010  0000100000 **11**000000 -> 129.170.8.193 /26
+
+
+> ## Subnet Example Three
+>
+> Given: Two Subnets 
+> * 129.170.8.0 /24
+> * 129.170.9.0 /24
+>
+> Questions: For each subnet,
+> * What is the network address?
+> * What is the Broadcast address?
+> * What are the FIRST and LAST useable IPs?
+>
+> * 129 in binary: 10000001 (128 + 1)
+> * 170 in binary: 10101010 (128 + 32 + 8 + 2)
+> * 8 in binary: 00001000 
+> 
+> Network ID                     Host ID
+> * 10000001.10101010.00001000.  00000000
+> * **The Subnet ID is included in the network ID here** 
+> 
+> Network Address: Network ID + Subnet ID + All 0's in the Host ID
+> * 10000001.10101010.00001000.00000000 -> 129.170.8.0 /24
+>
+> Broadcast Address: Network ID + Subnet ID + all 1's in the Host ID
+> * 10000001.10101010.00001000.11111111 -> 129.170.8.255 /24
+>
+> First Useable IP: Network ID + Subnet ID + all 0's with trailing 1 in the Host ID
+> * 10000001.10101010.00001000.00000001 -> 129.170.8.1 /24 
+>
+> Last Useable IP: Network ID + Subnet ID + all 1's with a trailing 0 in the Host ID 
+> * 10000001.10101010.00001000.11111110 -> 129.17.8.254 /24
+>
+> **Subnet 2: 129.170.9.0 /24**
+>
+> Network Address:
+> * 10000001.10101010.00001001.00000000 -> 129.179.9.0/24
+>
+> Broadcast Address: 
+> * 10000001.10101010.00001001.11111111 -> 129.170.9.255 /24
+>
+> First Useable IP:
+> * 10000001.10101010.00001001.00000001 -> 129.170.9.1 /24
+>
+> Last Usable IP:
+> * 10000001.10101010.00001001.11111110 -> 129.170.9.254 /24
+
+
+> ## Subnet Example Four
+>
+> Example Photo:
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/ff1a6d45-a357-4fe7-b7aa-9b6bece118be)
+>
+> Always start with the largest subnet first: Larget subnet boundaries are always valid for smaller ones, but smaller boundaries are *not* always valid for larger ones.
+>
+> For example: consider arranging /22 and /24 subnets for 129.170.8.0/16:
+> * If we start with /22:
+> * * 129.170.8.0./22 (ranges from 129.178.8.1 to 129.170.11.254)
+> * * 129.170.12.0/24 (ranges from 129.170.12.1 to 129.170.12.254)
+> * Net ID            Subnet     Host
+> * 1000001 10101010  00001100   00000000 (OK- Subnet covers it)
+> BUT, if we start with /24:
+> * * 129.170.8.0/24 (ranges from 129.170.8.1 to 129.170.8.254)
+> * * 129.170.9.0/22 (ranges from 129.170.9.1 to 129.170.12.254)
+> * Net ID            Subnet   Host
+> * 1000001 1010101   000010   00 00000000
+> * (Won't work because the subnet can't cover the entire range, 9 in binary - 0000**1**00, 12 in binary = 00001**1**00! 
+>
+> 
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/f6dc3822-0bcf-4031-b6d4-a218b0f122b6)
+>
+> Review Subnet Table:
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/a3232b02-6c80-4ee2-b67f-e8827abb055b)
+
+
+
+
 
