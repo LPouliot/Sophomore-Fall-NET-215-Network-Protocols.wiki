@@ -21,11 +21,11 @@ Fill in the Table with the closest subnet mask that will provide enough host IP'
 Subnet | CIDR | MASK
 -- | -- | --
 Main Hospital | /22 | 255.255.252.0
-Patient Wireless |   |  
-Community Health Center |   |  
-Outpatient Clinic |   |  
-Rural Clinic North |   |  
-Rural Clinic South |   |  
+Patient Wireless | /22   |  255.255.252.0
+Community Health Center | /23  |  255.255.254.0
+Outpatient Clinic | /24  |  255.255.255.0
+Rural Clinic North | /26  |  255.255.255.192
+Rural Clinic South | /26  |  255.255.255.192
 
 <!--EndFragment-->
 </body>
