@@ -40,6 +40,6 @@
 >  * * **Submit screenshot of correct command output (2 Points**)
 > * Go to PC8-Desktop-IP Configuration
 >  * * **Submit Screenshot of correct configuration (2 Points)**
-> * Ping PC1 from PC8**
+> * Ping PC1 from PC8
 >  * *  **Submit Screenshot of successful ping (1 Point)**
 
