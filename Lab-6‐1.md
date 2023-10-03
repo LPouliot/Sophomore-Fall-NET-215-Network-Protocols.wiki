@@ -41,12 +41,12 @@ Rural Clinic South | /26  |  255.255.255.192
 
 Subnet | CIDR | Network Address
 -- | -- | --
-Main Hospital | /22 | 10.18.0.0
-Patient Wireless |   | 10.18.4.0
-Community Health Center |   |  
-Outpatient Clinic |   |  
-Rural Clinic North |   | 10.18.11.0
-Rural Clinic South |   |  
+Main Hospital | /22 | 10.18.0.0 
+Patient Wireless | /22  | 10.18.4.0
+Community Health Center | /23  |  10.18.8.0
+Outpatient Clinic | /24  |  10.18.10.0
+Rural Clinic North | /26  | 10.18.11.0
+Rural Clinic South | /26  | 10.18.11.0
 
 <!--EndFragment-->
 </body>
