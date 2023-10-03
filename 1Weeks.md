@@ -52,9 +52,9 @@
 >
 > [Lab 6-1.1](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Lab-6%E2%80%901.1)
 >
-> [Lab ]()
+> [Lab 6-1](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Lab-6%E2%80%901)
 >
-> [Lab ]()
+> [Lab 6-2]()
 
 *** 
 
