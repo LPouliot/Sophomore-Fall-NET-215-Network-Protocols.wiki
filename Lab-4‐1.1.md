@@ -18,7 +18,7 @@
 > Create and complete a subnet table for the 5 subnets with the following headings (Columns):
 >
 > * Subnet Name (e.g. Central Office, West Wing, Telecom VPN…)
-> * # of nodes/hosts required
+> * #of nodes/hosts required
 > * Network Address (e.g. 10.17.128.0)
 > * Subnet Mask (e.g. 255.255.254.0)
 > * Subnet Prefix (e.g. /23)
