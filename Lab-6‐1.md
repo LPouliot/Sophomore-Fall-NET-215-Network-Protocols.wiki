@@ -65,11 +65,11 @@ Rural Clinic South | /26  | 10.18.11.0
 Subnet | First Useable IP | Last Useable IP
 -- | -- | --
 Main Hospital | 10.18.0.1 |  10.18.3.254
-Patient Wireless | 10.18.4.1  |  10.18.7.254
-Community Health Center | 10.18.8.1  |  10.18.9.254
-Outpatient Clinic | 10.18.10.1  |  10.18.10.254
+Patient Wireless | 10.18.4.1  | 10.18.7.254
+Community Health Center | 10.18.8.1  | 10.18.9.254
+Outpatient Clinic | 10.18.10.1  | 10.18.10.254
 Rural Clinic North | 10.18.11.1  | 10.18.11.62
-Rural Clinic South | 10.18.12.65 |  10.18.12.126
+Rural Clinic South | 10.18.12.65 | 10.18.12.126
 
 <!--EndFragment-->
 </body>
