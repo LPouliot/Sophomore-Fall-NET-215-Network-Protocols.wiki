@@ -43,3 +43,9 @@
 > * Ping PC1 from PC8
 >  * *  **Submit Screenshot of successful ping (1 Point)**
 
+## When working with 30.30.30.0/25 network for the two sections:
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/df600001-5981-4be5-a15f-0313fb9c2532)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/4689fbac-b17c-423e-8061-42381dbd11b4)
+
