@@ -58,13 +58,13 @@
 
 *** 
 
-##  Week 7: 
+##  Week 7: NAT and IPv6
 
 > [Notes]()
 >
-> [Lab ]()
+> [Lab 7-1]()
 >
-> [Lab ]()
+> [Midterm Study Guide]()
 
 *** 
 
