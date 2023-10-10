@@ -38,17 +38,17 @@
 
 ## `Layer 3 - NAT`
 
-Purpose of NAT
-Functions of a NAT'ing Router
-IP Masquerading
-Port-Address-Translation (PAT)
+* Purpose of NAT
+* Functions of a NAT'ing Router
+* IP Masquerading
+* Port-Address-Translation (PAT)
 
 ## `Layer 3 - IPv6`
 
-IPv6 address format (size, colon hex, zero compression, leading zeros)
-IPv6 Standard Subnetting (16-bit ID)
-IPv6 Header and differences with IPv4
-Creating an IPv6 address using SLAAC/EUI-64
+* IPv6 address format (size, colon hex, zero compression, leading zeros)
+* IPv6 Standard Subnetting (16-bit ID)
+* IPv6 Header and differences with IPv4
+* Creating an IPv6 address using SLAAC/EUI-64
 
 ## `Subnetting`
 
