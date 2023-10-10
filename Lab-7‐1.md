@@ -37,3 +37,46 @@
 If PAT is working, you should be able to ping the Burlington Telecom server from multiple PC's!
 
 
+## Submissions
+
+> ## `I. Capture ICMP`
+>
+> * Put Packet Tracer in Simulation Mode (Stopwatch in Lower Right)
+> * Under Event List Filters - Click Show All/None - to uncheck all protocols
+> * Then click Edit Filters and Select ICMP (ICMP should be the only one selected)
+> * Ping the Burlington Telecom Server IP Address (104.27.144.81) from the Skiff 3 Workstation
+> * Hit capture/forward a few time as the ICMP packet traverses the network.
+> * In the Simulation Panel - find the packet that says 
+> * * Last Device: -
+> * * At Device: Skiff 3
+> * * Click the colored Info block
+> * * This is the packet as it leaves the PC - make note of the SRC IP (and layer 2 MAC addresses)
+> * * _**Take Screenshot of OSI Model Layers**_
+> * Next, find the packet that says 
+> * * Last Device: Skiff 100 Switch
+> * * At Device: Cyber.Local Router
+> * * Click the colored Info block
+> * * This is the packet as crosses the router- make note of the SRC IP (and layer 2 MAC addresses) _**changes**_ between inbound and outbound - _**this is NAT at Work!**_
+> * * _**Take Screenshot of OSI Model Layers showing In and Out Layers**_
+> * Finally, Capture/Forward until the ping response goes all the way back to Skiff 3. Find the packet that says
+> * * Last Device: Burlington Telecom
+> * * At Device: Cyber.Local Router
+> * * Click the colored Info block
+> * * This is the packet as it returns to Cyber.Local - make note of the _**DST**_ IP header as it crosses ti router. _**This is NAT response translation Work!**_
+> * * _**Take Screenshot of OSI Model Layers showing In and Out Layers**_
+
+> ## `II. Show NAT Translation Table`
+>
+> * Return Packet Tracer to Realtime Mode (Clock in Lower Right)
+> * Click on a PC and go to Desktop Tab
+> * Open the Web Browser and inter 104.27.144.81 to see the BT Test Webpage
+> * Repeat steps 1-3 on at least 4 PC's
+> * Then, to view the NAT Table that the router is using to track sessions:
+> * * Go to Cyber.Local router and  get the Router# prompt (type exit if at Router(confg)#)
+> * * Then type the following command: `Router#sh ip nat translations` 
+> * * This shows the NAT Table and how TCP ports are used to track connections for the different Skiff and Foster Clients all using the same 216.93.144.10 address!
+> * * Table headings should look like the example below - but using the IP addresses from our network
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/59630aaa-02f2-46e8-9116-df76309de197)
+>
+> * **Take Screenshot of sh ip nat translations output**
