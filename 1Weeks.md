@@ -60,7 +60,7 @@
 
 ##  Week 7: NAT and IPv6
 
-> [Lab 7-1]()
+> [Lab 7-1](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Lab-7%E2%80%901)
 >
 > [Midterm Study Guide](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Midterm-Study-Guide)
 
