@@ -52,6 +52,9 @@ All of the commands written down on the prompt:
 > * Put Packet Tracer in Simulation Mode (Stopwatch in Lower Right)
 > * Under Event List Filters - Click Show All/None - to uncheck all protocols
 > * Then click Edit Filters and Select ICMP (ICMP should be the only one selected)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/abc74d1c-2e94-4b1d-bdef-da501f210b7e)
+>
 > * Ping the Burlington Telecom Server IP Address (104.27.144.81) from the Skiff 3 Workstation
 > * Hit capture/forward a few time as the ICMP packet traverses the network.
 > * In the Simulation Panel - find the packet that says 
@@ -60,24 +63,36 @@ All of the commands written down on the prompt:
 > * * Click the colored Info block
 > * * This is the packet as it leaves the PC - make note of the SRC IP (and layer 2 MAC addresses)
 > * * _**Take Screenshot of OSI Model Layers**_
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/6b7f9e10-2984-4efb-9ee6-be65d90c7ca7)
+>
 > * Next, find the packet that says 
 > * * Last Device: Skiff 100 Switch
 > * * At Device: Cyber.Local Router
 > * * Click the colored Info block
 > * * This is the packet as crosses the router- make note of the SRC IP (and layer 2 MAC addresses) _**changes**_ between inbound and outbound - _**this is NAT at Work!**_
 > * * _**Take Screenshot of OSI Model Layers showing In and Out Layers**_
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/b342adc2-6750-4109-9b91-502691917121)
+>
 > * Finally, Capture/Forward until the ping response goes all the way back to Skiff 3. Find the packet that says
 > * * Last Device: Burlington Telecom
 > * * At Device: Cyber.Local Router
 > * * Click the colored Info block
 > * * This is the packet as it returns to Cyber.Local - make note of the _**DST**_ IP header as it crosses ti router. _**This is NAT response translation Work!**_
 > * * _**Take Screenshot of OSI Model Layers showing In and Out Layers**_
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/6c9f06da-1440-4e88-af96-c6787a999ba2)
+
 
 > ## `II. Show NAT Translation Table`
 >
 > * Return Packet Tracer to Realtime Mode (Clock in Lower Right)
 > * Click on a PC and go to Desktop Tab
 > * Open the Web Browser and inter 104.27.144.81 to see the BT Test Webpage
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/1c45e58b-c8f7-4514-88e3-54bca0c736ad)
+>
 > * Repeat steps 1-3 on at least 4 PC's
 > * Then, to view the NAT Table that the router is using to track sessions:
 > * * Go to Cyber.Local router and  get the Router# prompt (type exit if at Router(confg)#)
@@ -88,3 +103,5 @@ All of the commands written down on the prompt:
 ![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/59630aaa-02f2-46e8-9116-df76309de197)
 >
 > * **Take Screenshot of sh ip nat translations output**
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/34a659ae-13ff-4442-ad58-27a415555cfc)
