@@ -1,4 +1,5 @@
 # Lab 8-1: IPv6 in Packet Tracer
+# TAKE NOTES FROM NOW ON
 
 ## Objectives: Implement basic IPv6 configuration for 2 networks
 
