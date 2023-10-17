@@ -66,7 +66,7 @@
 
 *** 
 
-##  Week 8: 
+##  Week 8: Midterm 
 
 > [Notes]()
 >
