@@ -70,9 +70,9 @@
 
 > [Notes]()
 >
-> [Lab ]()
+> [Lab 8-1](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Lab-8%E2%80%901)
 >
-> [Lab ]()
+> [Lab 8-1.1]()
 
 *** 
 
