@@ -17,6 +17,21 @@
 
 2. Watch the following video and perform the same steps in Packet Tracer:
 * [Basic IPv6 addressing with Packet Tracer 6.0 - Part 1Links to an external site.](https://www.youtube.com/watch?v=FVf-GvUVm5U)
+>
+> In Router0 CLI
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/b50490bd-ce77-4761-8a3e-5df8c540685f)
+>
+> Configuring in Router
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/b248d7bb-1236-4969-ada1-a90e806b7cc4)
+>
+
+
+
+
+
+
 
 3. **SUBMIT - Screenshot of PC1 command prompt successfully pinging the router on FE80::1 (2 Points)**
 
