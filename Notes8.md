@@ -2,6 +2,16 @@
 
 ***
 
+## TCP Intro
+
+> ## `TCP: Transport Control Protocol`
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/85f9ae3c-0a4d-4ab0-a936-1a30f81a39a1)
+
+
+
+
+
 ## TCP3 way Handshake  
 
 > ## `TCP 3-way handshake`
