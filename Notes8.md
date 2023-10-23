@@ -409,4 +409,8 @@
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/88938835-aca6-44ec-9e90-6398225b63bf)
 
+## Quiz Notes
+### Question Four
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/21cbb4f8-8f71-43da-aff7-f29e4371046e)
 
