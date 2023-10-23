@@ -385,5 +385,28 @@
 > * Used for the rest of the session/connection
 > * Window Scale = 2^X * 65,535
 > * Where X = scale factor _1-14), found in the OPTION header
-> If factor is 14, Window Size can be just over 1 Gigabyte
+> If the factor is 14, the Window Size can be just over 1 Gigabyte
+
+> ## `Window Scale Factor Example`
+>
+> SYN Packet:
+> * Options Field
+> * Window Scale = 7
+> * 2^7 = 128
+> So Window Size will be multiplied by 128 in subsequent packets
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/15c7460e-953c-4eb5-92c5-ec131f2f84de)
+
+> ## `Window Scale Factor Example #2`
+>
+> A later packet in same session
+>
+> Scale Factor:
+> * Multiply by 128 bytes
+> * Window size=229
+> * 229*128 =
+> * 29312 window
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/88938835-aca6-44ec-9e90-6398225b63bf)
+
 
