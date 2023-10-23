@@ -68,7 +68,7 @@
 
 ##  Week 8: Midterm 
 
-> [Notes]()
+> [Notes](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Notes6)
 >
 > [Lab 8-1](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Lab-8%E2%80%901)
 >
