@@ -413,4 +413,13 @@
 ### Question Four
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/21cbb4f8-8f71-43da-aff7-f29e4371046e)
-
+>
+> The 3-way Handshake is annotated in Yellow:
+> * The first part of the handshake is  SYN. This is the initial setup, as each side sends a control message that specifies an initial buffer size and sequence number. 
+> * The second part of the handshake is SYN/ACK. It acknowledges(ACK) the SYN and sessions started from the client to the server and then sends its own SYN to start the session from Server to Client, otherwise known as Bi-Directional Communication.
+> * The last highlighted packet in the handshake is the Acknowledgment(ACK)from the Client back to the server that the Server-to-Client session is set up. 
+>
+> The Session Termination Sequence is annotated in Blue:
+> * TCP has a special process used when having a session termination called Graceful Connection Shutdown, as TCP makes sure that both sides have agreed to shut down to avoid security risks. 
+> * The FIN flag in this process is used to close a connection.
+> * Both Fin and ACK flags in the process are sent in each direction to guarantee that all data has arrived before the connection is terminated. 
