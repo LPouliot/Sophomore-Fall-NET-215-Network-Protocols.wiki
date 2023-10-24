@@ -1,4 +1,4 @@
-# Lab 8-1: TCP Handshake and Connection Termination
+# Lab 9-1: TCP Handshake and Connection Termination
 
 ## Objectives: Observe and decode a TCP 3-way Handshake with attention to the SEQ/ACK #'s
 
@@ -15,15 +15,21 @@ Create a Simple Capture:
 > 1. Go back to browser tab and hit enter
 > 
 > 1. Stop Capture
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/5f92d6a3-9bc4-46c8-9e26-5ae6db6788a2)
 
 
 Analyze Capture:
 > 
 > 1. Filter the capture file if needed (ip.addr==95.216.26.30)
 > 
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/307c1771-2bdb-4c38-8471-dc24f7d94e75)
+>
 > 1. **SUBMIT: Take a screenshot of the 3 packets for the TCP handshake (1 point)**
 > * * **Note that there may be more than one connection started here; make sure to get all three packets from at least one of them in your screenshot.**
 > 
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/1a1bcf70-1734-4ccb-a80b-410b3e2314f5)
+>
 > 1. What is the TCP Port used by the client/browser? (Hint: Source on SYN)
 > 
 > 1. What is the TCP Port used by the web server? (Hint: Destination on SYN)
