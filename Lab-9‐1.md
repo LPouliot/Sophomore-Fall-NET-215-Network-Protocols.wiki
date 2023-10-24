@@ -5,13 +5,64 @@
 ## Lab Steps:
 
 ### Part 1 - The TCP Handshake - Setting up the Connection
-
+>
 Create a Simple Capture:
 
-1. 1. Open a new Incognito browser tab and type: 95.216.26.30 but don't hit enter yet
+1. Open a new Incognito browser tab and type: 95.216.26.30 but don't hit enter yet
 
-1. 2. Start a Wireshark Capture
+1. Start a Wireshark Capture
 
-1. 3. Go back to browser tab and hit enter
+1. Go back to browser tab and hit enter
 
-1. 4. Stop Capture
+1. Stop Capture
+>
+
+Analyze Capture:
+>
+1. Filter the capture file if needed (ip.addr==95.216.26.30)
+
+1. **SUBMIT: Take a screenshot of the 3 packets for the TCP handshake (1 point)**
+* * **Note that there may be more than one connection started here; make sure to get all three packets from at least one of them in your screenshot.**
+
+1. What is the TCP Port used by the client/browser? (Hint: Source on SYN)
+
+1. What is the TCP Port used by the web server? (Hint: Destination on SYN)
+
+1. Highlight the SYN packet and right-click the Sequence Number
+* * Select Protocol Preferences
+* * Uncheck "Relative sequence numbers"
+>
+
+### Part 2 - FIN Flag and Session Termination
+>
+Create a new Simple Capture:
+
+1. Open a another new Incognito browser tab and type: 95.216.26.30 but don't hit enter yet
+
+1. Start a Wireshark Capture
+
+1.Go back to browser tab and hit enter
+
+1. After page loads - close the tab - this will terminate the session
+
+1. Then Stop Capture
+>
+
+Analyze Capture:
+
+1. Filter the capture file if needed (ip.addr==95.216.26.30)
+
+1. Take a screenshot of the 3 or 4 packets for the the Session Termination 
+* * A FIN is sent in each direction (browser to server and server to browser)
+* * Each side also acknowledges the FIN with an ACK 
+
+1. **SUBMIT Screenshot** (1 Point)
+* * Note that there may be multiple FIN/ACKs here; make sure to include at least at least one FIN/ACK sent from the browser to the server and one from the server to the browser
+
+1. Right-click within the TCP Header in Wireshark - Protocol Preferences - Check "Relative Sequence Number"
+
+1. Based on the Sequence and Ack #'s found in the FIN/ACK packets you included in your screenshot:
+
+1. **SUBMIT: How many bytes were sent from browser to server? (1 Point)**
+
+1. **SUBMIT: How many bytes were sent from server to browser? (1 Point)**
