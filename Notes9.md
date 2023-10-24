@@ -361,6 +361,7 @@
 > * Need **reliability and flow control**
 > * Don't care about the performance loss due to overhead
 > * For example, transferring files between machines uses TCP, because the loss of any portion of the file renders the data useless 
+>
 > **UDP Apps:**
 > * **Don't really care if some of the data gets lost,** such as if you are streaming video or multimedia
 > * **Don't require acknowledgment or flow control functionality**
