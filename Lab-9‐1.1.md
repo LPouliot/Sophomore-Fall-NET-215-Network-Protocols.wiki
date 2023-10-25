@@ -163,7 +163,8 @@
 ## Question 1:
 ![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/ff10fbe7-d6ce-43b1-a437-89486a63316f)
 
-![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/159c3c6d-eb2c-4c2c-a1e1-14a02b7807da)
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/8c9dad18-8a52-47c1-982e-06256063de26)
+
 
 ## Question 2:
 > 
@@ -173,12 +174,13 @@
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/513eb735-547a-4d38-a755-7a0474c051cb)
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/c7b31957-181d-4069-9d78-5ddba196a67e)
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/599dba26-00c5-4212-a05e-bc7dd7ccdbb2)
 
 ## Question 3:
-![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/a622967e-f63d-429d-bbbe-38c65672505a)
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/16b15cdc-54d9-4b69-9645-0f67f39f63a4)
 
 ## Question 4:
-![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/053baca7-7fad-4899-bcb0-be9fa704df7c)
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/118d559e-7b25-45c4-a860-ccb38ac23749)
+
 
 
