@@ -84,7 +84,7 @@
 >
 > [Lab 9-1](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Lab-9%E2%80%901)
 >
-> [Lab 9-2]()
+> [Lab 9-2](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Lab-9%E2%80%902)
 >
 > [Lab 9-3](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Lab-9%E2%80%903)
 
