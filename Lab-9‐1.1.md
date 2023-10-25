@@ -104,6 +104,61 @@
 > A handshake occurs before every TCP communication sequence. When you are sorting through a busy capture file in search of the beginning of a communication sequence, the sequence SYN-SYN/ACK-ACK is a great marker.
 
 > `TCP Teardown`
+> * every handshake has a teardown
+> * TCP teardown is used to gracefully end a connection between two devices after they have finished communicating. 
+> * involves four packets, and it utilizes the FIN flag to signify the end of a connection.
+> * host A tells host B that it is finished communicating by sending a TCP packet with the FIN and ACK flags set. 
+> * Host B responds with an ACK packet and transmits its own FIN/ACK packet. 
+> * Host A responds with an ACK packet, ending the communication.
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/2cc0f242-df54-4c2a-b554-d94c82c0e3f5)
+
+> `TCP Teardown Wireshark`
+> * Beginning with the first packet in the sequence, you can see that the device at 67.228.110.120 initiates teardown by sending a packet with the FIN and ACK flags set (1)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/a04f9228-74c0-47a8-a1ab-69d133995e18)
+>
+> * Once this packet is sent, 172.16.16.128 responds with an ACK packet to acknowledge receipt of the first packet, and it sends a FIN/ACK packet.
+> * The process is complete when 67.228.110.120 sends a final ACK. 
+> * At this point, the communication between the two devices ends. If they need to begin communicating again, they will have to complete a new TCP handshake.
+
+> `TCP Resets`
+> * connections often end abruptly, in an ideal world, every connection would end gracefully with a TCP tear-down.
+> * a host may be misconfigured, or a potential attacker may perform a port scan.
+> * In these cases, when a packet is sent to a device that is not willing to accept it, a TCP packet with the RST flag set may be sent.
+> * he RST flag is used to indicate that a connection was closed abruptly or to refuse a connection attempt.
+
+> `TCP Resets RST Wireshark`
+> * The first packet in this file is from the host at 192.168.100.138, which is attempting to communicate with 192.168.100.1 on port 80. 
+> * What this host doesn’t know is that 192.168.100.1 isn’t listening on port 80 because it’s a Cisco router with no web interface configured.
+> * There is no service configured to accept connections on that port. In response to this attempted communication, 192.168.100.1 sends a packet to 192.168.100.138 telling it that communication won’t be possible over port 80.
+> * shows the abrupt end to this attempted communication in the TCP header of the second packet. The RST packet contains nothing other than RST and ACK flags (1), and no further communication follows.
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/a620cd15-2471-4965-8414-dc47ca35a022)
+
+> `User Datagram Protocol (UDP)`
+> * is the other layer 4 protocol commonly used on modern networks. 
+> * UDP aims to provide speedy transmission. For this reason, UDP is a best-effort service, commonly referred to as a connectionless protocol.
+> * A connectionless protocol doesn’t formally establish and terminate a connection between hosts, unlike TCP with its handshake and teardown processes.
+> * the protocols that rely on UDP typically have their own built-in reliability services or use certain features of ICMP to make the connection somewhat more reliable. 
+> * the application-layer protocols DNS and DHCP, which are highly dependent on the speed of packet transmission across a network, use UDP as their transport layer protocol, but they handle error checking and retransmission timers themselves.
+
+> `UDP Packet Structure (Header)`
+> * Source Port:  The port used to transmit the packet
+> * Destination Port:  The port to which the packet will be transmitted
+> * Packet Length:  The length of the packet in bytes
+> * Checksum:  Used to ensure that the contents of the UDP header and data are intact upon arrival
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/8807ee95-bbb4-40f1-9cd7-aa0ef41dd9b5)
+
+> `UDP Packet Tracer`
+> * contains one packet. This packet represents a DNS request, which uses UDP. When you expand the packet’s UDP header, you’ll see four fields
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/4a1cf239-a99d-4ba6-b894-4b7be3fc3e63)
+> 
+> * UDP does not care about reliable delivery. Therefore, any application that uses UDP must take special steps to ensure reliable delivery, if it is necessary.
+> * This is in contrast to TCP, which utilizes a formal connection setup and teardown, and has features in place to validate that packets were transmitted successfully.
+
 
 
 ## Question 1:
