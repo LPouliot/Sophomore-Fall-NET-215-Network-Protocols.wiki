@@ -43,12 +43,15 @@ Analyze Capture:
 > * * Uncheck "Relative sequence numbers"
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/9a8d2bb6-46ec-4c3c-a8b7-32633277b433)
-
-
-
-
-
-
+>
+> 1. **SUBMIT:** What is the initial Sequence # for communication from the Browser to the Server? (1 Point)
+>
+> 1. Highlight the SYN/ACK
+> * **SUBMIT:** What is the initial Sequence # for communication from the Server to the Browser? (1 Point)
+> * **SUBMIT:** What is the Ack# indicating that the packet from Browser to Server was received? (1 Point)>
+>
+> 1. 8. Highlight the ACK (3rd packet in Handshake)
+> * **SUBMIT:** What is the Ack# indicating that the packet from Server to Browser was received? (1 Point)
 
 
 
