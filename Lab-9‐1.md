@@ -28,15 +28,28 @@ Analyze Capture:
 > 1. **SUBMIT: Take a screenshot of the 3 packets for the TCP handshake (1 point)**
 > * * **Note that there may be more than one connection started here; make sure to get all three packets from at least one of them in your screenshot.**
 > 
-![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/1a1bcf70-1734-4ccb-a80b-410b3e2314f5)
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/26c3c318-b523-4ffb-b753-4d20c65ac960)
 >
 > 1. What is the TCP Port used by the client/browser? (Hint: Source on SYN)
 > 
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/42f36268-cf39-4740-9332-1d95701f2fef)
+> 
 > 1. What is the TCP Port used by the web server? (Hint: Destination on SYN)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/6cab4733-d4c3-430d-8d46-70dc996c85cd)
 > 
 > 1. Highlight the SYN packet and right-click the Sequence Number
 > * * Select Protocol Preferences
 > * * Uncheck "Relative sequence numbers"
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/9a8d2bb6-46ec-4c3c-a8b7-32633277b433)
+
+
+
+
+
+
+
 
 
 ### Part 2 - FIN Flag and Session Termination
