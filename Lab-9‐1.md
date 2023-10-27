@@ -102,3 +102,5 @@ Analyze Capture:
 > 
 > **SUBMIT: How many bytes were sent from server to browser? (1 Point)**
 > * The total number of bytes sent from server to browser is 4169 bytes, which was found as the sequence number in the packet
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/036956cb-5755-4e13-aac4-dd50c9496044)
