@@ -90,12 +90,14 @@
 
 *** 
 
-##  Week 10: 
+##  Week 10: UDP and DHCP
 
 > [Notes]()
 >
-> [Lab ]()
+> [Lab 10-1.1]()
 >
-> [Lab ]()
+> [Lab 10-1]()
+>
+> [Lab 10-2]()
 
 *** 
