@@ -324,6 +324,16 @@
 > * * * * **However**, many **devices have limits on how many VLANs they can support**
 > * * * * So, any valid VLAN number can be used but switch may only support 255 VLANs total
 
+> ## `VLANs and Routing`
+>
+> What needs to be added to allow VLAN 10 and 20 to communicate
+> * A Router
+>
+> If you mirrored (grabbed) packets from a switch ports - which ports would let you see a 802.1Q field in the header?
+> * The ports that connect the two switches (trunk ports)
+> 
+> Which layer header has the 802.1Q Field
+> * Layer 2 (added to Ethernet Header)
 
 
 
