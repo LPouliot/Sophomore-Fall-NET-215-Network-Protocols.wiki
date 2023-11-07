@@ -106,7 +106,7 @@
 
 > [Notes](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Notes11)
 >
-> [Quiz-2-StudyGuide]()
+> [Quiz-2-StudyGuide](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Quiz-2-Study-Guide)
 >
 > [Lab 11-1]()
 >
