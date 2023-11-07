@@ -104,7 +104,7 @@
 
 ##  Week 11: DNS and VLANs 
 
-> [Notes]()
+> [Notes](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Notes11)
 >
 > [Quiz-2-StudyGuide]()
 >
