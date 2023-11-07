@@ -102,15 +102,17 @@
 
 *** 
 
-##  Week 11:
+##  Week 11: DNS and VLANs 
 
 > [Notes]()
 >
-> [Lab ]()
+> [Quiz-2-StudyGuide]()
 >
-> [Lab ]()
+> [Lab 11-1]()
 >
-> [Lab ]()
+> [Lab 11-2]()
+>
+> [Lab 11-3]()
 
 *** 
 
