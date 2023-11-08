@@ -114,6 +114,32 @@
 > * EX: in Apache on Linux it is often /var/www/html
 > * In IIS for Windows, it is often c:\InetPub
 
+> ## URL and Web Root Example
+>
+> Imagine the URL: http://text.com/cncs/cyber.html
+> * cncs is a folder
+> * cyber.html is the file (resource)
+>
+> So where would you find cyber.html on the local filesystem
+> * On an Apache server, cyber.html could be found in **/var/www/html**/cncs/cyber.html
+> * On an IIS server, cyber.html could be found in **c:\InetPub**\cncs\cyber.htm
+>
+> So if Apache is used, could **http://test.com/var/www/html/cncd/cyber.html** locate the same cyber.html file?
+>
+> NO, because URL path starts from the Web Root
+>
+> So, the **filesystem** path in that URL would be:
+> * **/var/www/html**/var/www/html/cncs/cyber.html
+
+> ## URL and Web Root Example
+> 
+> Imagine the URL: http://text.com/cncs/cyber.html
+> * cncs is a folder
+> * cyber.html is the file (resource)
+>
+> So where would you find the cyber.html on the local filesystem?
+> * On an Apache server, cyber.html could be found in **/var/www/html**/cncs/cyber.html
+> * On an IIS server, cyber.html could be found in **c:\InetPub**\cncs\cyber.htm
 
 
 
