@@ -159,8 +159,7 @@
 > * Recursive 
 > 
 > For Iterative:
->
-> When a client sends an **iterative request** to a name server:
+> * When a client sends an **iterative request** to a name server:
 > * **The server responds the name of another server** that has the information
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/1ef3b14c-ee42-48cd-a540-0f3489875ab7)
