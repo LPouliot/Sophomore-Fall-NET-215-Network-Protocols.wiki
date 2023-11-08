@@ -95,7 +95,7 @@
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/22cea077-3da8-4894-afd2-2857e3e5327c)
 
-> ## Rekative Paths
+> ## Relative Paths
 >
 > When a user clicks a relative path, the browser takes them to that location on the current site.
 > 
