@@ -58,6 +58,65 @@
 
 ## URLs
 
+> ## Identifying and locating Resources 
+>
+> URls
+> * Each web server resource has a unique name, so clients can point out what resources they are interested in
+> * The server resource name is called a **uniform resource identifier**, or URl.
+> * URls are like the postal addresses of the internet, uniquely identifying and locating information resources around the world.
+
+> ## URLs
+>
+> URLs
+> * **Uniform Resource Locator** (URL) is the most common form of URl.
+> * * EX: HTTP://www.joes-hardware.com/specials/saw-blade.gif
+> * URLs describe the **specific location** of a resource on a **particular server**
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/849ae800-ad6e-48e6-89eb-934b941f6417)
+
+> ## URLs
+>
+> Most URLs follow a standardized format of three main parts:
+> * The first part of the URL is called the _Scheme_, and it describes the protocol used to access the resource. This is usually the HTTP protocol (HTTP://)
+> * The second part gives the server's Internet Address (EX: www.gones-hardware.com).
+> * The rest names a resource on the web sever (EX: /specials/saw-blade.gif).
+>
+> Today, almost every URl is a URL
 > 
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/e2120f5e-fda2-4c4c-9b2d-9617638841a9)
+
+> ## Absolute and Relative Paths
+>
+> **Absolute paths** _always_ include the domain name of the website, including **"HTTP://www**
+> 
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/6468382d-ae79-4ff3-9fb1-1f8784ded94f)
+>
+> **Relative paths** only point to a file or a file path
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/22cea077-3da8-4894-afd2-2857e3e5327c)
+
+> ## Rekative Paths
+>
+> When a user clicks a relative path, the browser takes them to that location on the current site.
+> 
+> for that reason, **you can only use relative paths when linking to pages or files within your site**, and you must use absolute paths if you're linking to a location on another website.
+> * <a href="linkhere.html">Click Me</a>
+>
+> This link points to a filename, with no path provided. This means that **linkhere.html** is located in the same folder as the page where this link appears
+
+> ## Understanding "Web Roots"
+>
+> Paths in URLs are not the same as full file system paths on the server
+> * They start at the "web root" directory 
+>
+> Web Root Directory:
+> * The folder which web server software uses to publish web resources
+> * EX: in Apache on Linux it is often /var/www/html
+> * In IIS for Windows, it is often c:\InetPub
+
+
+
+
+
 
 
