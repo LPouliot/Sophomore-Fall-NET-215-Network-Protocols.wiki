@@ -108,7 +108,7 @@
 >
 > [Quiz-2-StudyGuide](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Quiz-2-Study-Guide)
 >
-> [Lab 11-1]()
+> [Lab 11-1](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Lab-11.1)
 >
 > [Lab 11-2](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Lab-11%E2%80%902)
 >
