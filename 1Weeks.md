@@ -110,7 +110,7 @@
 >
 > [Lab 11-1]()
 >
-> [Lab 11-2]()
+> [Lab 11-2](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Lab-11%E2%80%902)
 >
 > [Lab 11-3](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Lab-11%E2%80%903)
 
