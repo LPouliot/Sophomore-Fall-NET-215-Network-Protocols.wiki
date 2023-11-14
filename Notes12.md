@@ -19,7 +19,7 @@
 > Both request and response messages have the same basic message structure:
 > * `Start Lines:` The beginning of every HTTP message
 > * * For _Requests:_ Tells the server what to do
-> * * For _Responses"_ Tells the client what happened
+> * * For _Responses:_ Tells the client what happened
 > 
 > * `Headers:`Important metadata about the message
 > * * Sent in the form "name : value"
