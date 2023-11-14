@@ -25,8 +25,10 @@
 > * * Sent in the form "name : value"
 >
 > * `Content:` The content being returned to the client
+
+
+> ## `Some Important`Request Headers:`
 >
-> Some Important `Request` Headers:
 > * `Host:` The domain name the browser is looking for.
 > * * Servers may host multiple sites under the same IP, so they need to know which one you're looking for
 >
