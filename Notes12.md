@@ -26,12 +26,7 @@
 >
 > * `Content:` The content being returned to the client
 >
-> **Example HTTP Request Message**
-> * The 'Host' Header is required for HTTP 1.1.
->
-![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/53ce722a-00ac-4262-87c0-beee1f63ceb3)
->
-> Some Important **Request** Headers:
+> Some Important `Request` Headers:
 > * `Host:` The domain name the browser is looking for.
 > * * Servers may host multiple sites under the same IP, so they need to know which one you're looking for
 >
@@ -42,10 +37,22 @@
 > `Referer:` What page are you coming from
 >
 > `If-Modified-Since:` If the page has not changed since this date, we can use the cached version on the client
+> **Example HTTP Request Message**
 >
+> * The 'Host' Header is required for HTTP 1.1.
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/53ce722a-00ac-4262-87c0-beee1f63ceb3)
+>
+>
+
+
+
+
+
 > **Example HTTP Response Message**
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/df1359d0-0ff1-4f96-b5ac-2ac4a170253e)
-
+>
+> 
 
 
