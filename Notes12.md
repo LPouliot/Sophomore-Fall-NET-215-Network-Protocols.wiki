@@ -29,12 +29,12 @@
 
 > ## `Some Important`Request Headers:`
 >
-> * `Host:` The domain name the browser is looking for.
-> * * Servers may host multiple sites under the same IP, so they need to know which one you're looking for
+> `Host:` The domain name the browser is looking for.
+> * Servers may host multiple sites under the same IP, so they need to know which one you're looking for
 >
-> * `User-Agent:` Information about the requestor
-> * * Browser data, OS data, system language 
-> * * Used by server to tailor their response based on the client
+> `User-Agent:` Information about the requestor
+> * Browser data, OS data, system language 
+> * Used by server to tailor their response based on the client
 >
 > `Referer:` What page are you coming from
 >
