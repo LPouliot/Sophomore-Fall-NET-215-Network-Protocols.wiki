@@ -1,7 +1,7 @@
 # Week 13 + 14 [Preview](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Notes11#week-12-preview)
 
+***
 ## Week 13 
-
 ***
 
 ## HTTP Messages
@@ -59,6 +59,127 @@
 > ## `Example HTTP Response Message`
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/df1359d0-0ff1-4f96-b5ac-2ac4a170253e)
+
+
+
+## HTTP Status Codes
+
+> ## `HTTP Start Lines`
+>
+> For requests, this is the _Method_ we will use to send data to the server
+> * Mostly applies when we're sending form data to a site. If we're not sending form data, we use GET
+> * `GET:` Sends data within the message URL
+> * `POST:` Sends data within the body of the message 
+>
+> POST Messages are _Slightly_ more secure:
+> * GET can be cached, POST messages are not
+> * GET remains on the browser history, POST does not
+> GET has length restrictions, POST does not
+>
+> HTTP Start Lines:
+> * For responses, this is the _Status Code_ indicating the result of our request
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/9c31b93f-1e59-451f-9f34-a89e8eae1519)
+
+> ## `Important Response Status Codes`
+>
+> 200: Request Successful
+>
+> 301: Site has moved (often for switch to HTTPS)
+>
+> 304: Page not modified since last request
+>
+> 400: Malformed request from client
+>
+> 401: Client not authorized to view page
+>
+> 403: Client forbidden from viewing page
+>
+> 404: Page not found on server
+>
+> 500: Internal error on server 
+
+***
+## Week 14
+***
+
+## HTTP GET vs POST
+
+> ## `What we've seen so far'
+>
+> Remember the basic layers of HTTP Messages:
+> * `1- Start Line:`
+> * * _Request:_ Method such as GET, HEAD...
+> * * _Response:_ Status Code 
+>
+> * `2- Headers`
+>
+> * `3- Body:`
+> * * Typically Response Only
+> * * POST is a Request that uses the body
+>
+> Based on our captures, what do we know about HTTP Message Privacy
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/2ba04588-1348-4f8d-a654-69cfce56ec00)
+
+> ## `HTTP Message Privacy`
+>
+> As we have seen in captures, anyone who is able to access an HTTP packet can read the contents
+>
+> That means all headers (Response and Request)
+>
+> All HTLP returned from the site (Responses)
+>
+> And any data sent from the client to the server when completing forms
+
+> ## `A bit about Forms`
+> 
+> A webform, web from, or HTML form on a web page allows a user to enter data that is:
+> * Processed by a script in the browser (client-side)
+> * Or sent to a server for processing (server-side)
+>
+> Forms are enclosed in HTML <form> tag.
+> * This tag specifies the communication endpoint the data entered into the form should be submitted to
+> * And the method of submitting the data, GET or POST
+
+> ## `Sample Form`
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/fe81750a-8f99-48c6-bef2-59bb6a6f1e6a)
+
+> ## `GETs and POSTs`
+>
+> `GET:` sends form data to the server in the URL
+> * Passes them as key/value pairs following in the "Query String" (After the ?)
+> * `EX:` GET /test/demo_form.asp**?first_name=adam&last_name=goldstien** HTTP/1.1
+> * Host:demo-side.com 
+>
+> `POST:` sends the data in the **body** of the request
+> * `EX:` POST /test/demo_form.asp HTTP /1.1
+> * Host: demo-side.com
+> * **first_name=adam&last_name=goldstien**
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/8e918c80-a297-4a52-b82b-6c76d519bd8f)
+>
+> **What is the impact of using the different methods?**
+>
+> GET:
+> * GET requests can be cached
+> * GET requests **remain in the browser history**
+> * GET requests can be bookmarked
+> * GET requests **should never be used when dealing with sensitive data**
+> * GET requests have length restrictions
+>
+> POST:
+> * POST requests are never cached
+> * POST requests do not remain in the browser history
+> * POST requests cannot be bookmarked
+> * POST requests have no restrictions on data length
+
+> ## `Useful Comparison Table`
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/assets/113251856/45fa5706-d898-45ed-a9f2-1ee6d1f4fdc2)
+
+
 
 
 
