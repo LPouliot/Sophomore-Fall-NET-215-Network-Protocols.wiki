@@ -118,7 +118,7 @@
 
 ##  Week 12:
 
-> [Notes]()
+> [Notes](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Notes12)
 >
 > [Lab 12-1]()
 >
