@@ -98,6 +98,8 @@
 > 404: Page not found on server
 >
 > 500: Internal error on server 
+>
+> [Status code 418](https://datatracker.ietf.org/doc/html/rfc2324)
 
 ***
 ## Week 14
