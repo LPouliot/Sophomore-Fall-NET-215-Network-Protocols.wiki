@@ -122,7 +122,7 @@
 >
 > [Lab 12-1](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Lab-12%E2%80%901)
 >
-> [Lab 12-2]()
+> [Lab 12-2](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Lab-12%E2%80%902)
 
 *** 
 
