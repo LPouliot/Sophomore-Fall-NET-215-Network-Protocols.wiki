@@ -130,7 +130,7 @@
 
 > [Notes]()
 >
-> [Final Exam Study Guide]()
+> [Final Exam Study Guide](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Ze-Final-Exam-Study-Guide)
 >
 > Working on the Labs for the next two weeks
 
@@ -140,18 +140,18 @@
 
 > [Notes]()
 >
-> [Lab 14-1.1]()
+> [Lab 14-1.1](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Lab-14%E2%80%901.1)
 >
-> [Lab 14-1]()
+> [Lab 14-1](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Lab-14%E2%80%901)
 >
-> [Lab 14-2]()
+> [Lab 14-2](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Lab-14%E2%80%902)
 >
-> [Lab 14-3]()
+> [Lab 14-3](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Lab-14%E2%80%903)
 
 *** 
 
 ##  Week 15:
 
-> [Final Exam Study Guide]()
+> [Final Exam Study Guide](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Ze-Final-Exam-Study-Guide)
 >
-> [Lab 15-1]()
+> [Lab 15-1](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Lab-15%E2%80%901)
