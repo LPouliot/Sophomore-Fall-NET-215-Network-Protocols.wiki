@@ -130,11 +130,9 @@
 
 > [Notes]()
 >
-> [Lab ]()
+> [Final Exam Study Guide]()
 >
-> [Lab ]()
->
-> [Lab ]()
+> Working on the Labs for the next two weeks
 
 *** 
 
@@ -142,20 +140,18 @@
 
 > [Notes]()
 >
-> [Lab ]()
+> [Lab 14-1.1]()
 >
-> [Lab ]()
+> [Lab 14-1]()
 >
-> [Lab ]()
+> [Lab 14-2]()
+>
+> [Lab 14-3]()
 
 *** 
 
 ##  Week 15:
 
-> [Notes]()
+> [Final Exam Study Guide]()
 >
-> [Lab ]()
->
-> [Lab ]()
->
-> [Lab ]()
+> [Lab 15-1]()
