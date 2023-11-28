@@ -128,7 +128,7 @@
 
 ##  Week 13:
 
-> [Notes]()
+> [Notes](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Notes13)
 >
 > [Final Exam Study Guide](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Ze-Final-Exam-Study-Guide)
 >
