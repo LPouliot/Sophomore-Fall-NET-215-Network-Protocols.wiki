@@ -144,8 +144,6 @@
 >
 > [Lab 14-1](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Lab-14%E2%80%901)
 >
-> [Lab 14-2](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Lab-14%E2%80%902)
->
 > [Lab 14-3](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Lab-14%E2%80%903)
 
 *** 
