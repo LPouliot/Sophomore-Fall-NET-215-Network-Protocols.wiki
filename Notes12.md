@@ -107,7 +107,7 @@
 
 ## HTTP GET vs POST
 
-> ## `What we've seen so far'
+> ## `What we've seen so far`
 >
 > Remember the basic layers of HTTP Messages:
 > * `1- Start Line:`
