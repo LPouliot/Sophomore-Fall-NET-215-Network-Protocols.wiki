@@ -137,8 +137,6 @@
 *** 
 
 ##  Week 14:
-
-> [Notes]()
 >
 > [Lab 14-1.1](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Lab-14%E2%80%901.1)
 >
