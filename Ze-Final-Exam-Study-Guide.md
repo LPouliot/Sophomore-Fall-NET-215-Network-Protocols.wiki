@@ -53,14 +53,65 @@ Part 2:
 * IPv6 Standard Subnetting (16-bit ID)
 * IPv6 Header and differences with IPv4
 
+`Subnetting`
+* The following table will be provided - KNOW how to use it!
+* * [VLSM-Table.pdf](https://champlain.instructure.com/courses/2088096/files/280038721/download?wrap=1)[Download VLSM-Table.pdf](https://champlain.instructure.com/courses/2088096/files/280038721/download?download_frd=1)
+* IP addresses for broadcast and network itself
+* Useable host IP ranges per subnet
+* CIDR and standard Subnet Mask notation
+
+`Layer 4 - General Layer 4 and UDP`
+* Layer 4 Multiplexing/De-multiplexing (UDP and TCP)
+* Layer 4 ports (UDP and TCP) if the header has ports then UDP (and TCP)
+* Sockets (UDP and TCP)
+* Types of Applications that use UDP
+* UDP Header
+
+`Layer 4 - TCP`
+* Features of TCP (connection-oriented, reliability...)
+* 3-way Handshake and TCP "Flags" (SYN, FIN, ACK)
+* Sequence and Acknowledgement Numbers
+* Connection Termination 
+* TCP Window Size
+* TCP Sliding Window (basic operation)
+* TCP Zero Window
+* TCP Retransmission
+* If the header has ports then TCP (and UDP)
+
+`Upper Layers - DHCP`
+* DHCP Operations Phases
+* DHCP Initialization and understanding of 4 steps (DORA)
+* DHCP Leases
+* DHCP Renewal and Rebinding
+* Parsing DHCP Headers
+
+`Upper Layers - DNS`
+* The need for address resolution
+* DNS Hierarchy and Levels (Root, TLD, Authoritative)
+* Role of Resource Records
+* Iterative and Recursive Queries
+* Parsing DNS Requests and Responses
 
 
+`Upper Layers - HTTP (Not Previously Tested)`
+* Decoding a simple URL
+* HTTP Messages (Request/Response)
+* Parts of a HTTP Message
+* Request Packet Format/Syntax
+* Common HTTP Methods 
+* Response Packet Format/Syntax
+* HTTP Status Code Ranges
+* Purpose and example of HTTP Request and Response Headers
+* Differences between GET and POST requests
 
-
-
-
-
-
+`Upper Layers - HTTPS (Not Previously Tested)`
+* Cryptography Terms
+* Basic definition, benefits, and function of Symmetric Key Cryptography
+* Basic definition, benefits, and function of Asymmetric Key Cryptography
+* Basic function of TLS
+* Role of Digital Certificates in TLS
+* General understanding of TLS Handshake
+ 
 
 
 
