@@ -2,10 +2,10 @@
 
 ## Possible Question Types:
 
-Part 1: 
+### Part 1: 
 * will feature primarily multiple-choice and short-answer questions. There will also be some math questions based on the numerical values of certain network concepts (server port numbers, header field sizes, HTTP status codes), so be ready for those!
 
-Part 2: 
+### Part 2: 
 * will feature larger questions that will involve investigating packet captures with Wireshark, building small networks with Packet Tracer, and making networking decisions based on scenario criteria (for example, would you use protocol A or protocol B in this situation?)
 
 ## Exam Topics:
