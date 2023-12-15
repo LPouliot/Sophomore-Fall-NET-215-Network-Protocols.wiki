@@ -116,7 +116,7 @@
 
 *** 
 
-##  Week 12:
+##  Week 12: HTTP Intro/Quiz 2
 
 > [Notes](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Notes12)
 >
@@ -126,7 +126,7 @@
 
 *** 
 
-##  Week 13:
+##  Week 13: More HTTP 
 
 > [Notes](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Notes13)
 >
@@ -136,7 +136,7 @@
 
 *** 
 
-##  Week 14:
+##  Week 14: HTTPS/TLS
 
 > [Notes](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Notes13)
 >
@@ -148,7 +148,7 @@
 
 *** 
 
-##  Week 15:
+##  Week 15: Getting ready for Final
 
 > [Final Exam Study Guide](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Ze-Final-Exam-Study-Guide)
 >
